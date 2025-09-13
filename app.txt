@@ -1,0 +1,93 @@
+Mapa de Uso – EquiVidaGT (20 pantallas)
+1.	Pantalla de bienvenida (Splash Screen)
+•	Fondo con ilustración de un jardín naciendo (flores y hojas animadas).
+•	Logo de EquiVidaGT en el centro.
+•	Colores suaves: verdes, amarillos y rosados.
+
+2.	Inicio de sesión
+•	Botones para “Iniciar sesión” y “Registrarse”.
+•	Ilustración de una maceta con brotes.
+•	Opción para entrar con Google/Apple.
+
+3.	Registro / Creación de perfil
+•	Campos: Nombre, edad, género, objetivo (bienestar, bajar de peso, ganar masa, manejo del estrés).
+•	Iconos ilustrados para cada objetivo.
+•	Barra de progreso de pasos del registro.
+
+4.	Selección de intereses
+•	Opciones como: Nutrición, Ejercicio, Mindfulness, Organización diaria.
+•	Representados por semillas que “plantas” al seleccionarlos.
+
+5.	Home / Panel principal
+•	Vista general del día: hábitos, progreso, motivación.
+•	Un jardín virtual que crece según el cumplimiento de hábitos.
+•	Botones rápidos: “Mi Día”, “Ejercicios”, “Recetas”, “Meditación”.
+
+6.	Mi Día (Organizador diario)
+Agenda visual con íconos para agua, comida, ejercicio, descanso.
+Fondo tipo calendario con ilustraciones ligeras.
+
+7.	Seguimiento de hábitos
+Lista de micro-hábitos con interruptores (ON/OFF).
+Barra de crecimiento de la planta asociada.
+
+8.	Progreso
+Vista “antes y después” con siluetas como en tu captura.
+Gráficas circulares y de barras para peso, medidas, energía.
+Animaciones suaves.
+
+9.	Medidas corporales
+Campos para peso, altura, medidas corporales.
+Ilustración de cinta métrica enrollándose.
+
+10.	Ejercicios – Lista
+Categorías: fuerza, cardio, estiramiento, yoga.
+Iconos grandes y coloridos.
+Filtros por duración y dificultad.
+
+11.	Ejercicio – Detalle
+Video o ilustración animada de cómo hacerlo.
+Descripción, tiempo estimado, calorías quemadas.
+Botón “Empezar ahora”.
+
+12.	Plan nutricional
+Vista de comidas del día con fotos atractivas.
+Calorías totales y por comida.
+Animación de frutas y verduras.
+
+13.	Recetas – Lista
+Categorías: dulces, saladas, snacks, bebidas.
+Fotos grandes y coloridas como las de tus capturas.
+Contador de calorías.
+
+14.	Receta – Detalle
+Foto principal + ingredientes + pasos ilustrados.
+Botón “Añadir a mi día”.
+
+15.	Mindfulness / Meditación
+Lista de audios o videos.
+Ilustraciones relajantes de naturaleza.
+Temporizador con animación de respiración.
+
+16.	Chat con asesor / comunidad
+Estilo amigable con burbujas redondeadas
+Fondo con patrón floral suave.
+Botón rápido para enviar fotos o notas de voz.
+
+17.	Retos y logros
+Lista de desafíos como “7 días de hidratación”.
+Medallas ilustradas y desbloqueables.
+
+18.	Perfil
+Foto, nombre, frase motivadora.
+Progreso general.
+Opción de editar datos y preferencias.
+
+
+19.	Configuración
+Idioma, notificaciones, privacidad.
+Iconos minimalistas con colores suaves.
+
+20.	Pantalla de motivación diaria
+Frases motivadoras ilustradas con animaciones.
+Ejemplo: una semilla creciendo cada vez que entras.

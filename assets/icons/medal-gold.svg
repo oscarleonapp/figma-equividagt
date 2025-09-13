@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <circle cx="24" cy="26" r="12" fill="#ffd24d" stroke="#e0bf4a" stroke-width="2"/>
+  <path d="M16 4l8 12 8-12" stroke="#94f2b9" stroke-width="6" stroke-linecap="round"/>
+  <text x="24" y="30" text-anchor="middle" font-family="system-ui,Segoe UI" font-size="12" font-weight="800" fill="#7a5d00">1</text>
+</svg>

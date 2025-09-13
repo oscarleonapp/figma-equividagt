@@ -1,0 +1,2714 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>EquiVidaGT · Prototipo HTML/CSS</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a href="#home" class="skip-link">Saltar al contenido</a>
+  <div class="app">
+
+    <!-- 1) Splash / Bienvenida -->
+    <section id="splash" class="screen default" aria-labelledby="h-splash">
+      <header class="appbar">
+        <span class="pill"><strong>EquiVidaGT</strong> · florece cada día</span>
+      </header>
+      <div class="card splash-hero" style="text-align:center;padding:32px 20px">
+        <img class="illu" src="assets/illustrations/logo.svg" alt="EquiVidaGT" style="margin:auto" loading="lazy" decoding="async" />
+        <div class="welcome-garden" aria-hidden="true" style="display:flex; justify-content:center; align-items:flex-end; height:120px; margin:20px 0; position:relative;">
+          <!-- Jardín con múltiples plantas -->
+          <div class="garden flower1" style="margin:0 8px;">
+            <div class="stem" style="height:60px;"></div>
+            <div class="leafL"></div>
+            <div class="leafR"></div>
+            <div class="flower" style="background:#ff8fb6;"></div>
+          </div>
+          <div class="garden flower2" style="margin:0 6px;">
+            <div class="stem" style="height:50px;"></div>
+            <div class="leafL"></div>
+            <div class="leafR"></div>
+            <div class="flower" style="background:#ffd24d;"></div>
+          </div>
+          <div class="garden flower3" style="margin:0 8px;">
+            <div class="stem" style="height:70px;"></div>
+            <div class="leafL"></div>
+            <div class="leafR"></div>
+            <div class="flower" style="background:#2ebf64;"></div>
+          </div>
+          <div class="garden flower4" style="margin:0 6px;">
+            <div class="stem" style="height:45px;"></div>
+            <div class="leafL"></div>
+            <div class="leafR"></div>
+            <div class="flower" style="background:#ff6b9d;"></div>
+          </div>
+          <div class="garden flower5" style="margin:0 8px;">
+            <div class="stem" style="height:65px;"></div>
+            <div class="leafL"></div>
+            <div class="leafR"></div>
+            <div class="flower" style="background:#9b59b6;"></div>
+          </div>
+        </div>
+        <h1 id="h-splash" class="title h1 mt-16">Bienvenido a <span style="color:var(--green-2)">EquiVidaGT</span></h1>
+        <p class="subtitle caption">Hábitos, nutrición, ejercicio y calma — todo en un mismo jardín.</p>
+        <div class="row justify-center mt-16" style="gap:10px">
+          <a class="btn" href="#login">Iniciar</a>
+          <a class="btn alt" href="#register">Crear perfil</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2) Inicio de sesión -->
+    <section id="login" class="screen" aria-labelledby="h-login">
+      <header class="appbar">
+        <a href="#splash" class="pill back">← Atrás</a>
+        <span class="pill">EquiVidaGT</span>
+      </header>
+      <h2 id="h-login" class="title h2">Iniciar sesión</h2>
+      <p class="subtitle caption">Tu jardín te espera 🌱</p>
+      <div class="grid mt-12">
+        <div class="card center">
+          <img class="illu lg float" src="assets/illustrations/pot.svg" alt="Maceta con brotes" style="margin:auto" loading="lazy" decoding="async" />
+        </div>
+        <div class="card grid" style="gap:12px">
+          <div class="field"><label>Correo</label><input placeholder="tucorreo@ejemplo.com" type="email" /></div>
+          <div class="field"><label>Contraseña</label><input placeholder="••••••••" type="password" /></div>
+          <button class="btn full">Entrar</button>
+          <div class="row" style="justify-content:center">
+            <a class="chip" href="#register">¿No tienes cuenta? Regístrate</a>
+          </div>
+        </div>
+        <div class="row" style="gap:10px;justify-content:space-between">
+          <a class="btn ghost" href="#home" style="flex:1">Google</a>
+          <a class="btn ghost" href="#home" style="flex:1">Apple</a>
+        </div>
+        <div class="seed"><i></i></div>
+      </div>
+    </section>
+
+    <!-- 3) Registro / Perfil -->
+    <section id="register" class="screen" aria-labelledby="h-register">
+      <header class="appbar">
+        <a href="#login" class="pill back">← Atrás</a>
+        <span class="pill">Nuevo perfil</span>
+      </header>
+      <h2 id="h-register" class="title h2">Crea tu perfil</h2>
+      <p class="subtitle caption">3 pasos • progreso</p>
+      <div class="card mt-12 mb-12">
+        <div class="bar" aria-label="Progreso registro"><span style="width:33%"></span></div>
+      </div>
+      <div class="grid">
+        <div class="card grid">
+          <div class="field"><label>Nombre</label><input placeholder="Tu nombre" /></div>
+          <div class="row">
+            <div class="field" style="flex:1"><label>Edad</label><input type="number" placeholder="28" /></div>
+            <div class="field" style="flex:1"><label>Género</label>
+              <select><option>Prefiero no decir</option><option>Femenino</option><option>Masculino</option><option>No binario</option></select>
+            </div>
+          </div>
+          <div class="field"><label>Objetivo</label>
+            <div class="pill-opt">
+              <span class="opt"><input id="o1" type="radio" name="obj" checked><label for="o1">Bienestar</label></span>
+              <span class="opt"><input id="o2" type="radio" name="obj"><label for="o2">Bajar de peso</label></span>
+              <span class="opt"><input id="o3" type="radio" name="obj"><label for="o3">Ganar masa</label></span>
+              <span class="opt"><input id="o4" type="radio" name="obj"><label for="o4">Manejo del estrés</label></span>
+            </div>
+          </div>
+          <a class="btn full" href="#interests">Continuar →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) Selección de intereses -->
+    <section id="interests" class="screen" aria-labelledby="h-int">
+      <header class="appbar">
+        <a href="#register" class="pill back">← Atrás</a>
+        <span class="pill">Paso 2/3</span>
+      </header>
+      <h2 id="h-int" class="title h2">Planta tus intereses</h2>
+      <p class="subtitle caption">Toca para sembrar semillas 🌱</p>
+      <div class="grid cols-2 md-cols-3 lg-cols-4 mt-10">
+        <label class="card seed"><input type="checkbox" hidden checked /><i></i><span style="margin-top:6px">Nutrición</span></label>
+        <label class="card seed"><input type="checkbox" hidden /><i></i><span style="margin-top:6px">Ejercicio</span></label>
+        <label class="card seed"><input type="checkbox" hidden /><i></i><span style="margin-top:6px">Mindfulness</span></label>
+        <label class="card seed"><input type="checkbox" hidden /><i></i><span style="margin-top:6px">Organización</span></label>
+      </div>
+      <div class="row mt-16">
+        <a class="btn alt" href="#register" style="flex:1">Volver</a>
+        <a class="btn" href="#home" style="flex:2">Finalizar</a>
+      </div>
+    </section>
+
+    <!-- 5) Home / Panel principal -->
+    <section id="home" class="screen" aria-labelledby="h-home">
+      <header class="appbar">
+        <span class="pill"><strong>EquiVidaGT</strong></span>
+        <a class="pill" id="open-search" href="#home" style="margin-left:auto">Buscar</a>
+        <span class="pill"><a href="#profile"><img class="icon" src="assets/icons/profile.svg" alt="" /> Perfil</a></span>
+      </header>
+      <h2 id="h-home" class="title h2">Tu jardín de hoy</h2>
+      <p class="subtitle caption">Resumen del día y accesos rápidos</p>
+      <div class="grid">
+        <div class="card" id="recos" aria-labelledby="h-recos">
+          <div class="row between"><strong id="h-recos">Para hoy (sugerencias)</strong>
+            <a class="chip" href="#settings">Ajustar preferencias</a>
+          </div>
+          <p class="hint caption mt-4">Basado en tu tiempo y energía</p>
+          <div class="grid cols-3 mt-8" id="reco-list"></div>
+        </div>
+        <div class="card">
+          <div class="row" style="justify-content:space-between">
+            <div style="flex:1">
+              <strong>Progreso de hábitos</strong>
+              <div class="bar mt-8"><span id="habits-progress-bar" style="width:64%"></span></div>
+              <p class="hint mt-8" id="habits-summary">Has cumplido 7/11 hábitos</p>
+            </div>
+            <div id="habits-donut" class="donut" style="--val:64" data-label="64%"></div>
+          </div>
+        </div>
+        <div class="card garden interactive-garden">
+          <div class="stem"></div>
+          <div class="leafL"></div>
+          <div class="leafR"></div>
+          <div class="flower"></div>
+          <div class="garden-info">
+            <strong>Tu jardín crece</strong>
+            <p class="hint" id="garden-status">cumple hábitos y florece</p>
+          </div>
+        </div>
+        <div class="grid cols-4 md-cols-3 lg-cols-4">
+          <a class="card center" href="#myday"><img class="icon" src="assets/icons/calendar.svg" alt="" /><div>Mi Día</div></a>
+          <a class="card center" href="#workouts"><img class="icon" src="assets/icons/dumbbell.svg" alt="" /><div>Ejercicios</div></a>
+          <a class="card center" href="#recipes"><img class="icon" src="assets/icons/bowl.svg" alt="" /><div>Recetas</div></a>
+          <a class="card center" href="#mindfulness"><img class="icon" src="assets/icons/meditate.svg" alt="" /><div>Meditación</div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6) Mi Día / Organizador -->
+    <section id="myday" class="screen" aria-labelledby="h-day">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Mi Día</span>
+      </header>
+      <h2 id="h-day" class="title h2">Agenda de hoy</h2>
+      <div class="grid">
+        <div class="card grid" id="myday-quick-items">
+          <div class="row between quick-item" data-item="water">
+            <div class="chip">💧 Agua (8 vasos)</div>
+            <div class="toggle"><input type="checkbox" data-quick="water"><span class="track"></span><span class="knob"></span></div>
+          </div>
+          <div class="row between quick-item" data-item="meals">
+            <div class="chip"><img class="icon small" src="assets/icons/bowl.svg" alt="" /> Comida (3 comidas)</div>
+            <div class="toggle"><input type="checkbox" data-quick="meals"><span class="track"></span><span class="knob"></span></div>
+          </div>
+          <div class="row between quick-item" data-item="exercise">
+            <div class="chip"><img class="icon small" src="assets/icons/dumbbell.svg" alt="" /> Ejercicio</div>
+            <div class="toggle"><input type="checkbox" data-quick="exercise"><span class="track"></span><span class="knob"></span></div>
+          </div>
+          <div class="row between quick-item" data-item="rest">
+            <div class="chip">😴 Descanso (8h)</div>
+            <div class="toggle"><input type="checkbox" data-quick="rest"><span class="track"></span><span class="knob"></span></div>
+          </div>
+        </div>
+        <div class="card">
+          <strong>Recordatorios activos</strong>
+          <div id="reminders-list">
+            <p class="hint" id="no-reminders">No tienes recordatorios programados</p>
+          </div>
+          <div class="row mt-8">
+            <button class="btn alt full" onclick="addReminder()">+ Agregar recordatorio</button>
+          </div>
+        </div>
+        <div class="card" id="agenda">
+          <strong>Mi día</strong>
+          <p class="hint caption mt-4" id="day-empty">No tienes actividades agregadas todavía</p>
+          <ul class="list" id="day-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) Seguimiento de hábitos -->
+    <section id="habits" class="screen" aria-labelledby="h-hab">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Hábitos</span>
+      </header>
+      <h2 id="h-hab" class="title h2">Micro-hábitos</h2>
+      <div class="grid">
+        <div class="card grid" id="habits-list">
+          <div class="row habit-item" style="justify-content:space-between" data-habit="water">
+            <span>💧 Beber 2 vasos de agua</span>
+            <span class="toggle"><input type="checkbox" data-habit="water"><span class="track"></span><span class="knob"></span></span>
+          </div>
+          <div class="row habit-item" style="justify-content:space-between" data-habit="stretch">
+            <span>🧘 10 min de estiramiento</span>
+            <span class="toggle"><input type="checkbox" data-habit="stretch"><span class="track"></span><span class="knob"></span></span>
+          </div>
+          <div class="row habit-item" style="justify-content:space-between" data-habit="breathing">
+            <span>😮‍💨 Respiración 4-7-8</span>
+            <span class="toggle"><input type="checkbox" data-habit="breathing"><span class="track"></span><span class="knob"></span></span>
+          </div>
+          <div class="row habit-item" style="justify-content:space-between" data-habit="dinner">
+            <span>🥗 Cena ligera</span>
+            <span class="toggle"><input type="checkbox" data-habit="dinner"><span class="track"></span><span class="knob"></span></span>
+          </div>
+          <div class="row habit-item" style="justify-content:space-between" data-habit="sleep">
+            <span>😴 Dormir 8 horas</span>
+            <span class="toggle"><input type="checkbox" data-habit="sleep"><span class="track"></span><span class="knob"></span></span>
+          </div>
+          <div class="row habit-item" style="justify-content:space-between" data-habit="meditation">
+            <span>🧠 5 min de meditación</span>
+            <span class="toggle"><input type="checkbox" data-habit="meditation"><span class="track"></span><span class="knob"></span></span>
+          </div>
+        </div>
+        <div class="card">
+          <strong>Crecimiento de planta</strong>
+          <div class="bar mt-8"><span id="garden-progress-bar" style="width:48%"></span></div>
+          <p class="hint mt-4" id="garden-status">Tu planta está creciendo bien</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8) Progreso -->
+    <section id="progress" class="screen" aria-labelledby="h-pro">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Progreso</span>
+      </header>
+      <h2 id="h-pro" class="title h2">Antes & Después</h2>
+      <div class="grid">
+        <div class="card silhouettes">
+          <div class="silhouette" aria-label="Antes"></div>
+          <div class="silhouette" aria-label="Después"></div>
+        </div>
+        <div class="card grid cols-3 place-center">
+          <div class="donut" style="--val:72" data-label="72%"></div>
+          <div>
+            <strong>Energía</strong>
+            <div class="bar" style="margin-top:6px;width:140px"><span style="width:80%"></span></div>
+          </div>
+          <div>
+            <strong>Medidas</strong>
+            <div class="bar" style="margin-top:6px;width:140px"><span style="width:58%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9) Medidas corporales -->
+    <section id="measurements" class="screen" aria-labelledby="h-med">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Medidas</span>
+      </header>
+      <h2 id="h-med" class="title h2">Registrar medidas</h2>
+      <div class="grid">
+        <div class="card grid">
+          <div class="row">
+            <div class="field" style="flex:1"><label>Peso (kg)</label><input type="number" placeholder="70"></div>
+            <div class="field" style="flex:1"><label>Altura (cm)</label><input type="number" placeholder="170"></div>
+          </div>
+          <div class="row">
+            <div class="field" style="flex:1"><label>Cintura (cm)</label><input type="number" placeholder="80"></div>
+            <div class="field" style="flex:1"><label>Cadera (cm)</label><input type="number" placeholder="95"></div>
+          </div>
+          <a class="btn full" href="#progress">Guardar</a>
+        </div>
+        <div class="card" style="text-align:center">
+          <img class="illu lg" src="assets/illustrations/tape.svg" alt="Cinta métrica" style="margin:auto" loading="lazy" decoding="async" />
+          <p class="hint mt-8">Recuerda medir a la misma hora</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10) Ejercicios – Lista -->
+    <section id="workouts" class="screen" aria-labelledby="h-wl">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Ejercicios</span>
+      </header>
+      <h2 id="h-wl" class="title h2">Categorías</h2>
+      <div class="row card" id="workout-filters">
+        <span class="chip selectable" role="button" aria-pressed="true"><img class="icon small" src="assets/icons/timer.svg" alt="" /> 10–30m</span>
+        <span class="chip selectable" role="button" aria-pressed="false"><img class="icon small" src="assets/icons/timer.svg" alt="" /> 30–45m</span>
+        <span class="chip selectable" role="button" aria-pressed="true"><img class="icon small" src="assets/icons/level.svg" alt="" /> Fácil</span>
+        <span class="chip selectable" role="button" aria-pressed="false"><img class="icon small" src="assets/icons/level.svg" alt="" /> Media</span>
+      </div>
+      <div class="grid cols-2 md-cols-3 lg-cols-4 mt-12" id="workout-grid">
+        <a class="card workout-card" href="#workout" data-workout="fuerza" data-title="Rutina de Fuerza" data-time="20m" data-calories="180" data-level="Fácil"><div class="imgph"><img src="assets/imagenes/ejercicios/fuerza.jpg" alt="Rutina de Fuerza"></div><strong>Fuerza</strong><div class="row"><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 20m</span><span class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> Fácil</span></div></a>
+        <a class="card workout-card" href="#workout" data-workout="cardio" data-title="Rutina de Cardio" data-time="15m" data-calories="220" data-level="Fácil"><div class="imgph"><img src="assets/imagenes/ejercicios/cardio.jpg" alt="Rutina de Cardio"></div><strong>Cardio</strong><div class="row"><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 15m</span><span class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> Fácil</span></div></a>
+        <a class="card workout-card" href="#workout" data-workout="yoga" data-title="Rutina de Yoga" data-time="10m" data-calories="120" data-level="Suave"><div class="imgph"><img src="assets/imagenes/ejercicios/yoga.jpg" alt="Rutina de Yoga"></div><strong>Yoga</strong><div class="row"><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 10m</span><span class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> Suave</span></div></a>
+        <a class="card workout-card" href="#workout" data-workout="estirar" data-title="Rutina de Estiramientos" data-time="12m" data-calories="80" data-level="Media"><div class="imgph"><img src="assets/imagenes/ejercicios/estirar.jpg" alt="Rutina de Estiramientos"></div><strong>Estiramientos</strong><div class="row"><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 12m</span><span class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> Media</span></div></a>
+      </div>
+    </section>
+
+    <!-- 11) Ejercicio – Detalle -->
+    <section id="workout" class="screen" aria-labelledby="h-wo">
+      <header class="appbar">
+        <a href="#workouts" class="pill back">← Ejercicios</a>
+        <span class="pill">Rutina</span>
+      </header>
+      <h2 id="h-wo" class="title h2">Rutina cuerpo completo</h2>
+      <div class="grid">
+        <img id="workout-image" class="media-img" src="assets/imagenes/ejercicios/cardio.jpg" alt="Rutina cuerpo completo" style="display: block; background: #f0f0f0;" />
+        <div class="card grid">
+          <div class="row between"><strong>Tiempo estimado</strong><span id="workout-time" class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 20 min</span></div>
+          <div class="row between"><strong>Calorías</strong><span id="workout-calories" class="badge"><img class="icon" src="assets/icons/flame.svg" alt="" /> ~180 kcal</span></div>
+          <div class="row between"><strong>Dificultad</strong><span id="workout-level" class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> Fácil</span></div>
+          <a class="btn full" href="#myday" data-action="add-day" data-kind="workout">Empezar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12) Plan nutricional -->
+    <section id="mealplan" class="screen" aria-labelledby="h-mp">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Plan nutricional</span>
+      </header>
+      <h2 id="h-mp" class="title h2">Comidas de hoy</h2>
+      <div class="row justify-center mt-8" style="gap:12px">
+        <img class="illu float" src="assets/icons/category-strawberry.svg" alt="" loading="lazy" decoding="async" />
+        <img class="illu float" src="assets/icons/category-salad.svg" alt="" loading="lazy" decoding="async" />
+      </div>
+      <div class="grid">
+        <div class="card grid cols-2">
+          <div class="meal"><img class="thumb" src="assets/imagenes/mealplan/meal-desayuno.jpg" data-webp="assets/imagenes/mealplan/meal-desayuno.webp" alt="Desayuno" loading="lazy" decoding="async" /><div><strong>Desayuno</strong><p class="hint">Avena con fruta</p><div class="bar"><span style="width:30%"></span></div><p class="hint">320 kcal</p></div></div>
+          <div class="meal"><img class="thumb" src="assets/imagenes/mealplan/meal-almuerzo.jpg" data-webp="assets/imagenes/mealplan/meal-almuerzo.webp" alt="Almuerzo" loading="lazy" decoding="async" /><div><strong>Almuerzo</strong><p class="hint">Bowl de quinoa</p><div class="bar"><span style="width:45%"></span></div><p class="hint">480 kcal</p></div></div>
+          <div class="meal"><img class="thumb" src="assets/imagenes/mealplan/meal-snack.jpg" data-webp="assets/imagenes/mealplan/meal-snack.webp" alt="Snack" loading="lazy" decoding="async" /><div><strong>Snack</strong><p class="hint">Yogur + nueces</p><div class="bar"><span style="width:15%"></span></div><p class="hint">180 kcal</p></div></div>
+          <div class="meal"><img class="thumb" src="assets/imagenes/mealplan/meal-cena.jpg" data-webp="assets/imagenes/mealplan/meal-cena.webp" alt="Cena" loading="lazy" decoding="async" /><div><strong>Cena</strong><p class="hint">Sopa + ensalada</p><div class="bar"><span style="width:35%"></span></div><p class="hint">390 kcal</p></div></div>
+        </div>
+        <a class="btn full" href="#recipes">Ver recetas</a>
+      </div>
+    </section>
+
+    <!-- 13) Recetas – Lista -->
+    <section id="recipes" class="screen" aria-labelledby="h-rl">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Recetas</span>
+      </header>
+      <h2 id="h-rl" class="title h2">Explora categorías</h2>
+      <div class="grid cols-4 md-cols-3 lg-cols-4">
+        <a class="card center" href="#recipe"><img class="icon" src="assets/icons/category-strawberry.svg" alt="" loading="lazy" decoding="async" /><div class="hint">Dulces</div></a>
+        <a class="card center" href="#recipe"><img class="icon" src="assets/icons/category-salad.svg" alt="" loading="lazy" decoding="async" /><div class="hint">Saladas</div></a>
+        <a class="card center" href="#recipe"><img class="icon" src="assets/icons/category-pretzel.svg" alt="" loading="lazy" decoding="async" /><div class="hint">Snacks</div></a>
+        <a class="card center" href="#recipe"><img class="icon" src="assets/icons/category-drink.svg" alt="" loading="lazy" decoding="async" /><div class="hint">Bebidas</div></a>
+      </div>
+      <div class="grid cols-2 mt-12" id="recipes-grid">
+        <a class="card recipe-card" href="#recipe"><div class="imgph"><img src="assets/imagenes/recetas/1.jpg" alt="Ensalada arcoíris"></div><strong>Ensalada arcoíris</strong><div class="row between"><span class="badge"><img class="icon" src="assets/icons/flame.svg" alt="" /> 310 kcal</span><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 10m</span></div></a>
+        <a class="card recipe-card" href="#recipe"><div class="imgph"><img src="assets/imagenes/recetas/2.jpg" alt="Batido verde"></div><strong>Batido verde</strong><div class="row between"><span class="badge"><img class="icon" src="assets/icons/flame.svg" alt="" /> 220 kcal</span><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 5m</span></div></a>
+        <a class="card recipe-card" href="#recipe"><div class="imgph"><img src="assets/imagenes/recetas/3.jpg" alt="Avena overnight"></div><strong>Avena overnight</strong><div class="row between"><span class="badge"><img class="icon" src="assets/icons/flame.svg" alt="" /> 290 kcal</span><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 8m</span></div></a>
+        <a class="card recipe-card" href="#recipe"><div class="imgph"><img src="assets/imagenes/recetas/4.jpg" alt="Hummus & crudités"></div><strong>Hummus & crudités</strong><div class="row between"><span class="badge"><img class="icon" src="assets/icons/flame.svg" alt="" /> 260 kcal</span><span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 12m</span></div></a>
+      </div>
+    </section>
+
+    <!-- 14) Receta – Detalle -->
+    <section id="recipe" class="screen" aria-labelledby="h-rd">
+      <header class="appbar">
+        <a href="#recipes" class="pill back">← Recetas</a>
+        <span class="pill">Detalle</span>
+      </header>
+      <h2 id="h-rd" class="title h2">Ensalada arcoíris</h2>
+      <div class="row" style="gap:8px;margin:6px 0 0">
+        <span class="badge"><img class="icon" src="assets/icons/flame.svg" alt="" /> 310 kcal</span>
+        <span class="badge"><img class="icon" src="assets/icons/timer.svg" alt="" /> 10m</span>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="imgph"><img src="assets/imagenes/recetas/1.jpg" alt="Ensalada arcoíris"></div></div>
+        <div class="card grid">
+          <strong>Ingredientes</strong>
+          <ul style="margin:0 0 8px 16px">
+            <li>Hojas verdes</li><li>Tomate, zanahoria, pepino</li><li>Garbanzos cocidos</li><li>Vinagreta ligera</li>
+          </ul>
+          <strong>Pasos</strong>
+          <ol style="margin:0 0 8px 16px">
+            <li>Mezcla vegetales.</li><li>Añade garbanzos.</li><li>Sirve con vinagreta.</li>
+          </ol>
+          <a class="btn full" href="#myday" data-action="add-day" data-kind="recipe">Añadir a mi día</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15) Mindfulness / Meditación -->
+    <section id="mindfulness" class="screen" aria-labelledby="h-min">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Mindfulness</span>
+      </header>
+      <h2 id="h-min" class="title h2">Respira y suelta</h2>
+      <div class="grid">
+        <div class="card center">
+          <div class="breathe" aria-label="Animación de respiración"></div>
+          <p class="hint">Inhala 4s • Retén 4s • Exhala 6s</p>
+        </div>
+        <div class="card grid">
+          <a href="#mindfulness" class="chip">Meditación guiada 5m</a>
+          <a href="#mindfulness" class="chip">Escaneo corporal 8m</a>
+          <a href="#mindfulness" class="chip">Atención plena 10m</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16) Chat asesor / comunidad -->
+    <section id="chat" class="screen" aria-labelledby="h-chat">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Comunidad</span>
+      </header>
+      <h2 id="h-chat" class="title h2">Chat</h2>
+      <div class="grid">
+        <div class="card chat-bg">
+          <div class="row items-start mb-8">
+            <div class="chip"><img class="icon small" src="assets/icons/chat.svg" alt="" /> Asesor</div>
+            <div class="card" style="background:#e6fff0">¡Bienvenida! ¿Cómo vas con el agua hoy?</div>
+          </div>
+          <div class="row items-start justify-end">
+            <div class="card" style="background:#fff0f6">Llevo 3 vasos 😊</div>
+          </div>
+          <div class="row mt-10">
+            <div class="field" style="flex:1"><input placeholder="Escribe un mensaje…"></div>
+            <a class="btn" href="#chat">Enviar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17) Retos y logros -->
+    <section id="challenges" class="screen" aria-labelledby="h-cha">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Retos & Logros</span>
+      </header>
+      <h2 id="h-cha" class="title h2">Desafíos activos</h2>
+      <div class="grid">
+        <div id="active-challenges">
+          <!-- Dynamic challenges will be inserted here -->
+        </div>
+        
+        <div class="card">
+          <div class="row between mb-8">
+            <strong>Logros recientes</strong>
+            <span id="achievement-count" class="badge">0 desbloqueados</span>
+          </div>
+          <div id="recent-achievements" class="grid cols-3 place-center">
+            <!-- Recent achievements will be shown here -->
+          </div>
+          <div class="row justify-center mt-8">
+            <button class="btn alt" onclick="showAchievementGallery()">Ver todos los logros</button>
+          </div>
+        </div>
+        
+        <div class="card">
+          <strong>Próximos logros</strong>
+          <p class="hint mt-4">Sigue así para desbloquear estos logros:</p>
+          <div id="upcoming-achievements" class="grid mt-8">
+            <!-- Upcoming achievements preview -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18) Perfil -->
+    <section id="profile" class="screen" aria-labelledby="h-prof">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Perfil</span>
+      </header>
+      <h2 id="h-prof" class="title h2">Tu perfil</h2>
+      <div class="grid">
+        <div class="card row" style="gap:12px;align-items:center">
+          <div class="seed" style="--s:72px;height:72px;width:72px;border-radius:50%"></div>
+          <div style="flex:1"><strong>EquiUser</strong><p class="hint">“Pequeños pasos, grandes cambios”</p></div>
+          <a class="chip" href="#settings">Editar</a>
+        </div>
+        <div class="card grid cols-2 place-center">
+          <div>
+            <div class="donut" style="--val:64" data-label="64%"></div>
+            <p class="hint" style="text-align:center">Progreso general</p>
+          </div>
+          <div>
+            <strong>Preferencias</strong>
+            <ul style="margin:8px 0 0 18px"><li>Nutrición</li><li>Mindfulness</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 19) Configuración -->
+    <section id="settings" class="screen" aria-labelledby="h-set">
+      <header class="appbar">
+        <a href="#profile" class="pill back">← Perfil</a>
+        <span class="pill">Configuración</span>
+      </header>
+      <h2 id="h-set" class="title h2">Preferencias</h2>
+      <div class="grid">
+        <div class="card grid">
+          <div class="row" style="justify-content:space-between"><span>Idioma</span>
+            <select><option>Español</option><option>English</option></select>
+          </div>
+          <div class="row" style="justify-content:space-between"><span>Notificaciones</span>
+            <span class="toggle"><input type="checkbox" checked><span class="track"></span><span class="knob"></span></span>
+          </div>
+          <div class="row" style="justify-content:space-between"><span>Privacidad</span>
+            <a class="chip" href="#settings">Ver</a>
+          </div>
+        </div>
+        <div class="card grid" id="pref-recos">
+          <strong>Preferencias de recomendaciones</strong>
+          <div class="row between">
+            <label for="pref-time">Tiempo disponible hoy</label>
+            <select id="pref-time">
+              <option value="10">10 minutos</option>
+              <option value="15">15 minutos</option>
+              <option value="20" selected>20 minutos</option>
+              <option value="30">30 minutos</option>
+            </select>
+          </div>
+          <div class="row between">
+            <label for="pref-energy">Nivel de energía</label>
+            <select id="pref-energy">
+              <option value="low">Bajo</option>
+              <option value="mid" selected>Medio</option>
+              <option value="high">Alto</option>
+            </select>
+          </div>
+          <div class="row between">
+            <label for="pref-focus">Enfoque principal</label>
+            <select id="pref-focus">
+              <option value="balanced" selected>Equilibrado</option>
+              <option value="workout">Ejercicio</option>
+              <option value="nutrition">Nutrición</option>
+              <option value="mindfulness">Mindfulness</option>
+            </select>
+          </div>
+          <div class="row justify-end">
+            <a class="btn" id="save-prefs" href="#settings">Guardar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 20) Pantalla motivación diaria -->
+    <section id="motivation" class="screen" aria-labelledby="h-mot">
+      <header class="appbar">
+        <a href="#home" class="pill back">← Inicio</a>
+        <span class="pill">Motivación</span>
+      </header>
+      <h2 id="h-mot" class="title h2">Tu semilla de hoy</h2>
+      <div class="grid">
+        <div class="card" style="text-align:center;padding:26px 16px">
+          <div class="garden" style="height:170px">
+            <div class="stem" style="animation-duration:3.3s"></div>
+            <div class="leafL"></div><div class="leafR"></div><div class="flower"></div>
+          </div>
+          <p style="font-weight:700;margin:12px 0">“Cuida lo pequeño y lo pequeño cuidará de ti.”</p>
+          <p class="hint">Vuelve cada día para ver crecer tu jardín 🌼</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navegación inferior (visible en secciones principales) -->
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#myday" aria-label="Mi Día"><img class="icon" src="assets/icons/calendar.svg" alt="" /><div class="label">Mi Día</div></a></li>
+        <li><a href="#workouts" aria-label="Ejercicios"><img class="icon" src="assets/icons/dumbbell.svg" alt="" /><div class="label">Ejercicios</div></a></li>
+        <li><a href="#recipes" aria-label="Recetas"><img class="icon" src="assets/icons/bowl.svg" alt="" /><div class="label">Recetas</div></a></li>
+        <li><a href="#mindfulness" aria-label="Meditación"><img class="icon" src="assets/icons/meditate.svg" alt="" /><div class="label">Meditar</div></a></li>
+      </ul>
+  </nav>
+
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="search" class="overlay" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="panel">
+      <strong id="search-title">Buscar</strong>
+      <input id="search-input" class="search-input mt-8" placeholder="Ej. cardio, ensalada, meditación" />
+      <div class="results" id="search-results"><ul></ul></div>
+      <div class="row justify-end mt-8"><a href="#home" id="close-search" class="chip">Cerrar</a></div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    
+    // --- PHASE 1: VISUAL ENHANCEMENTS ---
+    
+    // Button loading states
+    function addButtonLoadingStates(){
+      document.addEventListener('click', function(ev){
+        var btn = ev.target.closest('.btn');
+        if(!btn || btn.classList.contains('loading')) return;
+        
+        // Add loading state
+        btn.classList.add('loading');
+        var originalText = btn.textContent;
+        
+        // Remove loading after delay
+        setTimeout(function(){
+          btn.classList.remove('loading');
+        }, 1500 + Math.random() * 1000);
+      });
+    }
+    
+    // Image loading with skeleton
+    function setupImageLoading(){
+      document.querySelectorAll('img').forEach(function(img){
+        if(img.complete){
+          img.classList.add('loaded');
+        } else {
+          img.addEventListener('load', function(){
+            setTimeout(function(){
+              img.classList.add('loaded');
+            }, 300 + Math.random() * 500);
+          });
+        }
+      });
+    }
+    
+    // Form validation
+    function setupFormValidation(){
+      document.querySelectorAll('input[type="email"]').forEach(function(input){
+        input.addEventListener('blur', function(){
+          var field = input.closest('.field');
+          var isValid = input.value.includes('@') && input.value.includes('.');
+          
+          field.classList.remove('valid', 'invalid');
+          if(input.value.length > 0){
+            field.classList.add(isValid ? 'valid' : 'invalid');
+          }
+        });
+      });
+      
+      document.querySelectorAll('input[type="password"]').forEach(function(input){
+        input.addEventListener('input', function(){
+          var field = input.closest('.field');
+          field.classList.remove('valid', 'invalid');
+          if(input.value.length >= 6){
+            field.classList.add('valid');
+          } else if(input.value.length > 0) {
+            field.classList.add('invalid');
+          }
+        });
+      });
+      
+      document.querySelectorAll('input[type="text"], input[type="number"]').forEach(function(input){
+        input.addEventListener('input', function(){
+          var field = input.closest('.field');
+          field.classList.remove('valid', 'invalid');
+          if(input.value.trim().length > 0){
+            field.classList.add('valid');
+          }
+        });
+      });
+    }
+    
+    // Initialize phase 1 enhancements
+    addButtonLoadingStates();
+    setupImageLoading();
+    setupFormValidation();
+    
+    // --- PHASE 2: CORE INTERACTIVITY ---
+    
+    // Habit tracking system
+    var HABITS_KEY = 'eqv.habits';
+    var STREAKS_KEY = 'eqv.streaks';
+    
+    function getHabits(){
+      try {
+        return JSON.parse(localStorage.getItem(HABITS_KEY) || '{}');
+      } catch(e) {
+        return {};
+      }
+    }
+    
+    function saveHabits(habits){
+      localStorage.setItem(HABITS_KEY, JSON.stringify(habits));
+    }
+    
+    function getStreaks(){
+      try {
+        var streaks = JSON.parse(localStorage.getItem(STREAKS_KEY) || '{}');
+        // Ensure all habit streaks exist with default value 0
+        var allHabits = ['water', 'stretch', 'breathing', 'dinner', 'sleep', 'meditation'];
+        allHabits.forEach(function(habit){
+          if(streaks[habit] === undefined) streaks[habit] = 0;
+        });
+        return streaks;
+      } catch(e) {
+        return {water: 0, stretch: 0, breathing: 0, dinner: 0, sleep: 0, meditation: 0};
+      }
+    }
+    
+    function saveStreaks(streaks){
+      localStorage.setItem(STREAKS_KEY, JSON.stringify(streaks));
+    }
+    
+    function updateHabitProgress(){
+      var habits = getHabits();
+      var today = new Date().toDateString();
+      var todayHabits = habits[today] || {};
+      
+      // Count completed habits for today
+      var completed = 0;
+      var total = 6; // Total number of habits
+      
+      Object.keys(todayHabits).forEach(function(key){
+        if(todayHabits[key]) completed++;
+      });
+      
+      var dailyPercentage = Math.round((completed / total) * 100);
+      
+      // Calculate garden progress based on streaks (for visual growth)
+      var streaks = getStreaks();
+      var streakAverage = 0;
+      var streakCount = 0;
+      
+      Object.keys(streaks).forEach(function(habit){
+        if(streaks[habit] > 0){
+          streakAverage += Math.min(streaks[habit] * 15, 90); // Cap at 90% per streak
+          streakCount++;
+        }
+      });
+      
+      var gardenPercentage = streakCount > 0 ? Math.round(streakAverage / streakCount) : dailyPercentage;
+      gardenPercentage = Math.max(gardenPercentage, dailyPercentage); // At least today's progress
+      
+      // Update progress bar in home (daily progress)
+      var homeBar = document.getElementById('habits-progress-bar');
+      var homeSummary = document.getElementById('habits-summary');
+      var homeDonut = document.getElementById('habits-donut');
+      
+      if(homeBar) homeBar.style.width = dailyPercentage + '%';
+      if(homeSummary) homeSummary.textContent = 'Has cumplido ' + completed + '/' + total + ' hábitos';
+      if(homeDonut) {
+        homeDonut.style.setProperty('--val', dailyPercentage);
+        homeDonut.setAttribute('data-label', dailyPercentage + '%');
+      }
+      
+      // Update garden progress (streak-based growth)
+      var gardenBar = document.getElementById('garden-progress-bar');
+      var gardenStatus = document.getElementById('garden-status');
+      
+      if(gardenBar) gardenBar.style.width = gardenPercentage + '%';
+      if(gardenStatus) {
+        var messages = [
+          'Tu planta necesita más cuidado',
+          'Tu planta está empezando a crecer',
+          'Tu planta está creciendo bien',
+          'Tu planta está floreciendo',
+          '¡Tu jardín está en plena floración!'
+        ];
+        var messageIndex = Math.min(Math.floor(gardenPercentage / 20), 4);
+        gardenStatus.textContent = messages[messageIndex];
+      }
+      
+      // Update garden visual with streak-based percentage
+      updateGardenVisual(gardenPercentage);
+    }
+    
+    function updateGardenVisual(percentage){
+      var gardens = document.querySelectorAll('.garden');
+      gardens.forEach(function(garden){
+        var stem = garden.querySelector('.stem');
+        var leafL = garden.querySelector('.leafL');
+        var leafR = garden.querySelector('.leafR');
+        var flower = garden.querySelector('.flower');
+        
+        // Animate stem growth
+        if(stem) {
+          var height = Math.max(20, percentage * 1.2) + 'px';
+          stem.style.height = height;
+        }
+        
+        // Animate leaves appearance
+        if(percentage >= 30) {
+          if(leafL) {
+            leafL.style.opacity = '1';
+            leafL.style.transform = 'rotate(-28deg) scale(1)';
+          }
+          if(leafR) {
+            leafR.style.opacity = '1';
+            leafR.style.transform = 'rotate(28deg) scale(1)';
+          }
+        } else {
+          if(leafL) {
+            leafL.style.opacity = '0.3';
+            leafL.style.transform = 'rotate(-28deg) scale(0.8)';
+          }
+          if(leafR) {
+            leafR.style.opacity = '0.3';
+            leafR.style.transform = 'rotate(28deg) scale(0.8)';
+          }
+        }
+        
+        // Animate flower bloom
+        if(percentage >= 70) {
+          if(flower) {
+            flower.style.opacity = '1';
+            flower.style.transform = 'scale(1)';
+          }
+        } else {
+          if(flower) {
+            flower.style.opacity = '0.3';
+            flower.style.transform = 'scale(0.7)';
+          }
+        }
+        
+        // Add special effects for full bloom
+        if(percentage >= 95) {
+          if(flower) {
+            flower.style.boxShadow = '0 0 20px rgba(255, 183, 197, 0.6)';
+          }
+        }
+      });
+    }
+    
+    function setupHabitTracking(){
+      document.querySelectorAll('input[data-habit]').forEach(function(input){
+        var habitId = input.getAttribute('data-habit');
+        
+        // Load saved state
+        var habits = getHabits();
+        var today = new Date().toDateString();
+        var todayHabits = habits[today] || {};
+        
+        input.checked = todayHabits[habitId] || false;
+        
+        // Handle changes
+        input.addEventListener('change', function(){
+          var habits = getHabits();
+          var today = new Date().toDateString();
+          var todayHabits = habits[today] || {};
+          
+          todayHabits[habitId] = input.checked;
+          habits[today] = todayHabits;
+          saveHabits(habits);
+          
+          // Update streaks
+          var streaks = getStreaks();
+          if(input.checked) {
+            streaks[habitId] = (streaks[habitId] || 0) + 1;
+          } else {
+            streaks[habitId] = 0;
+          }
+          saveStreaks(streaks);
+          
+          // Update progress
+          updateHabitProgress();
+          
+          // Show feedback
+          if(typeof showToast === 'function') {
+            var habitName = input.closest('.habit-item').querySelector('span').textContent.replace(/[^\w\s]/g, '').trim();
+            showToast(input.checked ? '✓ ' + habitName + ' completado' : habitName + ' marcado como pendiente');
+          }
+        });
+      });
+      
+      // Initial update
+      updateHabitProgress();
+    }
+    
+    setupHabitTracking();
+    
+    // Enhanced Mi Día system
+    var MYDAY_KEY = 'eqv.myday';
+    var REMINDERS_KEY = 'eqv.reminders';
+    
+    function getMyDayData(){
+      try {
+        return JSON.parse(localStorage.getItem(MYDAY_KEY) || '{}');
+      } catch(e) {
+        return {};
+      }
+    }
+    
+    function saveMyDayData(data){
+      localStorage.setItem(MYDAY_KEY, JSON.stringify(data));
+    }
+    
+    function getReminders(){
+      try {
+        return JSON.parse(localStorage.getItem(REMINDERS_KEY) || '[]');
+      } catch(e) {
+        return [];
+      }
+    }
+    
+    function saveReminders(reminders){
+      localStorage.setItem(REMINDERS_KEY, JSON.stringify(reminders));
+    }
+    
+    function setupMyDayTracking(){
+      document.querySelectorAll('input[data-quick]').forEach(function(input){
+        var itemId = input.getAttribute('data-quick');
+        
+        // Remove existing listener if any
+        input.removeEventListener('change', input._changeHandler);
+        
+        // Load saved state
+        var myDayData = getMyDayData();
+        var today = new Date().toDateString();
+        var todayData = myDayData[today] || {};
+        
+        input.checked = todayData[itemId] || false;
+        
+        // Create and store the handler
+        input._changeHandler = function(){
+          var myDayData = getMyDayData();
+          var today = new Date().toDateString();
+          var todayData = myDayData[today] || {};
+          
+          todayData[itemId] = input.checked;
+          myDayData[today] = todayData;
+          saveMyDayData(myDayData);
+          
+          // Show feedback
+          if(typeof showToast === 'function') {
+            var itemName = input.closest('.quick-item').querySelector('.chip').textContent.trim();
+            showToast(input.checked ? '✓ ' + itemName + ' completado' : itemName + ' marcado como pendiente');
+          }
+          
+          // Update habit progress (these items also count as habits)
+          updateHabitProgress();
+        };
+        
+        // Add the handler
+        input.addEventListener('change', input._changeHandler);
+      });
+    }
+    
+    function updateRemindersList(){
+      var reminders = getReminders();
+      var remindersList = document.getElementById('reminders-list');
+      var noReminders = document.getElementById('no-reminders');
+      
+      if(!remindersList) return;
+      
+      if(reminders.length === 0) {
+        if(noReminders) noReminders.style.display = 'block';
+        return;
+      }
+      
+      if(noReminders) noReminders.style.display = 'none';
+      
+      var now = new Date();
+      var todayReminders = reminders.filter(function(r) {
+        var reminderDate = new Date(r.date);
+        return reminderDate.toDateString() === now.toDateString();
+      });
+      
+      var html = todayReminders.map(function(reminder, index){
+        var time = new Date(reminder.date).toLocaleTimeString('es-ES', {hour: '2-digit', minute: '2-digit'});
+        var isPast = new Date(reminder.date) < now;
+        var statusClass = isPast ? 'style="opacity:0.6"' : '';
+        return '<div class="row between mt-4" ' + statusClass + '>' +
+               '  <span>' + reminder.text + ' • ' + time + '</span>' +
+               '  <button class="chip" onclick="removeReminder(' + reminders.indexOf(reminder) + ')">×</button>' +
+               '</div>';
+      }).join('');
+      
+      remindersList.innerHTML = html || '<p class="hint">No tienes recordatorios para hoy</p>';
+    }
+    
+    // Global functions for reminders
+    window.addReminder = function(){
+      var text = prompt('¿Qué te quieres recordar?');
+      if(!text) return;
+      
+      var time = prompt('¿A qué hora? (ej: 14:30)', '10:00');
+      if(!time) return;
+      
+      var today = new Date();
+      var timeParts = time.split(':');
+      var reminderDate = new Date(today.getFullYear(), today.getMonth(), today.getDate(), 
+                                  parseInt(timeParts[0]), parseInt(timeParts[1]));
+      
+      var reminders = getReminders();
+      reminders.push({
+        text: text,
+        date: reminderDate.toISOString()
+      });
+      
+      saveReminders(reminders);
+      updateRemindersList();
+      
+      if(typeof showToast === 'function') {
+        showToast('Recordatorio agregado para las ' + time);
+      }
+    };
+    
+    window.removeReminder = function(index){
+      var reminders = getReminders();
+      reminders.splice(index, 1);
+      saveReminders(reminders);
+      updateRemindersList();
+      
+      if(typeof showToast === 'function') {
+        showToast('Recordatorio eliminado');
+      }
+    };
+    
+    setupMyDayTracking();
+    updateRemindersList();
+    
+    // Re-setup tracking when navigating to Mi Día
+    window.addEventListener('hashchange', function(){
+      if(location.hash === '#myday') {
+        setTimeout(function(){
+          setupMyDayTracking();
+        }, 100);
+      }
+    });
+    
+    // Setup tracking if already on Mi Día page
+    if(location.hash === '#myday') {
+      setTimeout(function(){
+        setupMyDayTracking();
+      }, 100);
+    }
+    
+    // Functional exercise filters
+    function setupExerciseFilters(){
+      var filterChips = document.querySelectorAll('#workout-filters .chip.selectable');
+      
+      filterChips.forEach(function(chip){
+        chip.addEventListener('click', function(){
+          // Toggle this filter
+          var isPressed = chip.getAttribute('aria-pressed') === 'true';
+          chip.setAttribute('aria-pressed', isPressed ? 'false' : 'true');
+          
+          // Apply filters
+          applyExerciseFilters();
+          
+          if(typeof showToast === 'function') {
+            var filterText = chip.textContent.trim();
+            showToast(isPressed ? 'Filtro ' + filterText + ' desactivado' : 'Filtro ' + filterText + ' activado');
+          }
+        });
+      });
+    }
+    
+    function applyExerciseFilters(){
+      var workoutGrid = document.getElementById('workout-grid');
+      if(!workoutGrid) return;
+      
+      var cards = workoutGrid.querySelectorAll('a.card');
+      var filters = getActiveFilters();
+      
+      cards.forEach(function(card, index){
+        var workoutData = {
+          title: card.querySelector('strong').textContent.trim(),
+          time: extractTime(card),
+          level: extractLevel(card)
+        };
+        
+        var shouldShow = matchesFilters(workoutData, filters);
+        
+        if(shouldShow) {
+          card.style.display = 'flex';
+          card.style.animationDelay = (index * 50) + 'ms';
+          card.classList.add('fadeInUp');
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      
+      // Show count
+      var visibleCount = Array.from(cards).filter(function(card){ 
+        return card.style.display !== 'none'; 
+      }).length;
+      
+      if(typeof showToast === 'function' && visibleCount > 0) {
+        setTimeout(function(){
+          showToast(visibleCount + ' ejercicio' + (visibleCount !== 1 ? 's' : '') + ' disponible' + (visibleCount !== 1 ? 's' : ''));
+        }, 300);
+      }
+    }
+    
+    function getActiveFilters(){
+      var filterChips = document.querySelectorAll('#workout-filters .chip.selectable');
+      var filters = {
+        time: [],
+        level: []
+      };
+      
+      filterChips.forEach(function(chip){
+        if(chip.getAttribute('aria-pressed') === 'true') {
+          var text = chip.textContent.trim();
+          if(text.includes('10–30m')) filters.time.push('short');
+          if(text.includes('30–45m')) filters.time.push('medium');
+          if(text.includes('45m+')) filters.time.push('long');
+          if(text.includes('Fácil')) filters.level.push('easy');
+          if(text.includes('Media')) filters.level.push('medium');
+          if(text.includes('Difícil')) filters.level.push('hard');
+        }
+      });
+      
+      return filters;
+    }
+    
+    function extractTime(card){
+      var badge = card.querySelector('.badge');
+      if(!badge) return 'short';
+      var text = badge.textContent;
+      var minutes = parseInt(text.match(/(\d+)m/)?.[1] || '15');
+      if(minutes <= 30) return 'short';
+      if(minutes <= 45) return 'medium';
+      return 'long';
+    }
+    
+    function extractLevel(card){
+      var badges = card.querySelectorAll('.badge');
+      for(var i = 0; i < badges.length; i++) {
+        var text = badges[i].textContent.toLowerCase();
+        if(text.includes('fácil') || text.includes('suave')) return 'easy';
+        if(text.includes('media')) return 'medium';
+        if(text.includes('difícil') || text.includes('intenso')) return 'hard';
+      }
+      return 'easy';
+    }
+    
+    function matchesFilters(workoutData, filters){
+      // If no filters active, show all
+      if(filters.time.length === 0 && filters.level.length === 0) {
+        return true;
+      }
+      
+      var timeMatch = filters.time.length === 0 || filters.time.includes(workoutData.time);
+      var levelMatch = filters.level.length === 0 || filters.level.includes(workoutData.level);
+      
+      return timeMatch && levelMatch;
+    }
+    
+    // Initialize filters when on workouts page
+    if(location.hash === '#workouts' || !location.hash) {
+      setTimeout(setupExerciseFilters, 100);
+    }
+    
+    window.addEventListener('hashchange', function(){
+      if(location.hash === '#workouts') {
+        setTimeout(setupExerciseFilters, 100);
+      }
+    });
+    
+    // Enhanced search with highlighting and history
+    var SEARCH_HISTORY_KEY = 'eqv.search.history';
+    
+    function getSearchHistory(){
+      try {
+        return JSON.parse(localStorage.getItem(SEARCH_HISTORY_KEY) || '[]');
+      } catch(e) {
+        return [];
+      }
+    }
+    
+    function saveSearchHistory(query){
+      if(!query || query.length < 2) return;
+      
+      var history = getSearchHistory();
+      // Remove if exists and add to front
+      history = history.filter(function(item){ return item !== query; });
+      history.unshift(query);
+      // Keep only last 10
+      history = history.slice(0, 10);
+      
+      localStorage.setItem(SEARCH_HISTORY_KEY, JSON.stringify(history));
+    }
+    
+    function highlightText(text, query){
+      if(!query) return text;
+      var regex = new RegExp('(' + query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+      return text.replace(regex, '<mark style="background:#ffd24d;padding:2px 4px;border-radius:4px;font-weight:600">$1</mark>');
+    }
+    
+    // Override existing renderResults with enhanced version
+    window.renderResults = function(q){ 
+      if(!results) return; 
+      var qq=(q||'').toLowerCase().trim();
+      
+      // Show search history if no query
+      if(!qq) {
+        showSearchHistory();
+        return;
+      }
+      
+      // Save to history when user types
+      if(qq.length >= 2) {
+        saveSearchHistory(q.trim());
+      }
+      
+      // Enhanced search - fuzzy matching
+      var items = INDEX.filter(function(it){ 
+        var label = it.label.toLowerCase();
+        if(label.includes(qq)) return true;
+        
+        // Fuzzy search - match words
+        var queryWords = qq.split(' ');
+        return queryWords.some(function(word){ 
+          return word.length >= 2 && label.includes(word); 
+        });
+      }).slice(0,12);
+      
+      // Sort by relevance
+      items.sort(function(a, b){
+        var aLabel = a.label.toLowerCase();
+        var bLabel = b.label.toLowerCase();
+        
+        // Exact match first
+        if(aLabel.startsWith(qq) && !bLabel.startsWith(qq)) return -1;
+        if(bLabel.startsWith(qq) && !aLabel.startsWith(qq)) return 1;
+        
+        // Then by kind preference
+        var prefs = (typeof loadPrefs==='function')? loadPrefs() : {};
+        var ePref = (prefs.energy||'mid');
+        
+        function kindRank(it){
+          if(ePref==='high' && it.kind==='workout') return 0;
+          if(ePref==='low' && it.kind==='mindfulness') return 0;
+          if(it.kind==='recipe') return 1;
+          return 2;
+        }
+        
+        return kindRank(a) - kindRank(b);
+      });
+      
+      var prefs = (typeof loadPrefs==='function')? loadPrefs() : {};
+      var tPref = parseInt(prefs.time||20,10);
+      var ePref = (prefs.energy||'mid');
+      
+      results.innerHTML = items.map(function(it){
+        var add = '';
+        var metaTxt = '';
+        var metaIcon = '';
+        var energyBadge = '';
+        var iconName = it.icon || '';
+        
+        if(it.kind==='workout'){
+          iconName = (ePref==='low')? 'stretch.svg' : (ePref==='high'? 'dumbbell.svg' : 'run.svg');
+        }
+        
+        if(it.kind==='workout' || it.kind==='recipe' || it.kind==='mindfulness'){
+          if(it.kind==='workout'){
+            var wDur = (tPref<=15)? (tPref>=12? tPref: 12) : (tPref>=30? 30 : 20);
+            metaTxt = wDur+'m';
+            metaIcon = 'timer.svg';
+            var eLabel = (ePref==='high')? 'intenso' : (ePref==='low'? 'suave' : 'moderado');
+            energyBadge = '<span class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> '+eLabel+'</span>';
+          } else if(it.kind==='recipe'){
+            metaTxt = (tPref<=10)? 'rápida' : (tPref<=20? 'media':'completa');
+            metaIcon = '';
+          } else {
+            var mDur = (tPref<=10)? 5 : 10;
+            metaTxt = mDur+'m';
+            metaIcon = 'timer.svg';
+          }
+          add = '<a class="chip" href="#myday" data-action="add-day" data-kind="'+it.kind+'" data-title="'+it.label+'" data-meta="'+metaTxt+'">Añadir</a>';
+        } else if(it.kind==='day') {
+          metaTxt = 'Mi día';
+        }
+        
+        var badge = metaTxt ? ('<span class="badge">'+ (metaIcon? '<img class="icon" src="assets/icons/'+metaIcon+'" alt="" />':'') + ' '+metaTxt+'</span>') : '';
+        var highlightedLabel = highlightText(it.label, q);
+        
+        return '<li style="animation:fadeInUp 0.3s ease both;animation-delay:' + (items.indexOf(it) * 50) + 'ms">\n'
+          + ' <div class="row between">\n'
+          + '  <a href="'+it.target+'" class="row">\n'
+          + '    <img class="icon" src="assets/icons/'+iconName+'" alt="" />\n'
+          + '    <span>'+highlightedLabel+'</span>\n'
+          +      badge + (energyBadge? ('\n    '+energyBadge) : '') + '\n'
+          + '  </a>\n'
+          + '  <div class="actions">'+add+'</div>\n'
+          + ' </div>\n'
+          + '</li>';
+      }).join('');
+    };
+    
+    function showSearchHistory(){
+      if(!results) return;
+      
+      var history = getSearchHistory();
+      if(history.length === 0) {
+        results.innerHTML = '<li><div class="row"><span class="hint">Escribe para buscar ejercicios, recetas o meditaciones</span></div></li>';
+        return;
+      }
+      
+      var historyHTML = '<li><div class="row"><strong>Búsquedas recientes</strong></div></li>';
+      history.forEach(function(query, index){
+        historyHTML += '<li style="animation:fadeInUp 0.3s ease both;animation-delay:' + (index * 30) + 'ms">' +
+          '<div class="row between">' +
+          '<a href="#" onclick="fillSearch(\'' + query + '\')" class="row">' +
+          '<img class="icon" src="assets/icons/search.svg" alt="" style="opacity:0.6" />' +
+          '<span>' + query + '</span>' +
+          '</a>' +
+          '<button class="chip" onclick="removeFromHistory(\'' + query + '\')">×</button>' +
+          '</div>' +
+          '</li>';
+      });
+      
+      results.innerHTML = historyHTML;
+    }
+    
+    window.fillSearch = function(query){
+      var input = document.getElementById('search-input');
+      if(input) {
+        input.value = query;
+        renderResults(query);
+      }
+    };
+    
+    window.removeFromHistory = function(query){
+      var history = getSearchHistory().filter(function(item){ return item !== query; });
+      localStorage.setItem(SEARCH_HISTORY_KEY, JSON.stringify(history));
+      showSearchHistory();
+    };
+    
+    // --- PHASE 3: GAMIFICATION SYSTEM ---
+    
+    var ACHIEVEMENTS_KEY = 'eqv.achievements';
+    var CHALLENGES_KEY = 'eqv.challenges';
+    
+    // Achievement definitions
+    var ACHIEVEMENTS = [
+      {
+        id: 'first_habit',
+        name: '🌱 Primer Paso',
+        description: 'Completa tu primer hábito',
+        type: 'bronze',
+        condition: function(data){ return data.habitsCompleted >= 1; }
+      },
+      {
+        id: 'week_warrior',
+        name: '🔥 Guerrero Semanal',
+        description: 'Completa hábitos durante 7 días seguidos',
+        type: 'gold',
+        condition: function(data){ return data.maxStreak >= 7; }
+      },
+      {
+        id: 'hydration_hero',
+        name: '💧 Héroe de la Hidratación',
+        description: 'Bebe agua 10 días seguidos',
+        type: 'silver',
+        condition: function(data){ return data.streaks.water >= 10; }
+      },
+      {
+        id: 'exercise_enthusiast',
+        name: '🏃 Entusiasta del Ejercicio',
+        description: 'Completa 20 ejercicios',
+        type: 'silver',
+        condition: function(data){ return data.exercisesCompleted >= 20; }
+      },
+      {
+        id: 'perfect_day',
+        name: '⭐ Día Perfecto',
+        description: 'Completa todos los hábitos en un día',
+        type: 'gold',
+        condition: function(data){ return data.perfectDays >= 1; }
+      },
+      {
+        id: 'meditation_master',
+        name: '🧘 Maestro de la Meditación',
+        description: 'Medita durante 15 días seguidos',
+        type: 'gold',
+        condition: function(data){ return data.streaks.meditation >= 15; }
+      },
+      {
+        id: 'recipe_explorer',
+        name: '🍽️ Explorador de Recetas',
+        description: 'Prueba 10 recetas diferentes',
+        type: 'bronze',
+        condition: function(data){ return data.recipesCompleted >= 10; }
+      },
+      {
+        id: 'early_bird',
+        name: '🌅 Madrugador',
+        description: 'Completa actividades antes de las 10 AM durante 5 días',
+        type: 'silver',
+        condition: function(data){ return data.earlyActivities >= 5; }
+      }
+    ];
+    
+    // Challenge definitions
+    var CHALLENGES = [
+      {
+        id: 'hydration_7days',
+        name: '7 días de hidratación',
+        description: 'Bebe al menos 8 vasos de agua durante 7 días seguidos',
+        progress: 0,
+        target: 7,
+        type: 'streak',
+        checkCondition: function(data){ return data.streaks.water; }
+      },
+      {
+        id: 'exercise_20times',
+        name: '20 ejercicios completos',
+        description: 'Completa cualquier ejercicio 20 veces',
+        progress: 0,
+        target: 20,
+        type: 'count',
+        checkCondition: function(data){ return data.exercisesCompleted; }
+      },
+      {
+        id: 'perfect_week',
+        name: 'Semana perfecta',
+        description: 'Completa todos los hábitos durante 7 días seguidos',
+        progress: 0,
+        target: 7,
+        type: 'streak',
+        checkCondition: function(data){ return data.perfectDaysStreak; }
+      }
+    ];
+    
+    function getAchievements(){
+      try {
+        return JSON.parse(localStorage.getItem(ACHIEVEMENTS_KEY) || '[]');
+      } catch(e) {
+        return [];
+      }
+    }
+    
+    function saveAchievements(achievements){
+      localStorage.setItem(ACHIEVEMENTS_KEY, JSON.stringify(achievements));
+    }
+    
+    function getChallenges(){
+      try {
+        var saved = JSON.parse(localStorage.getItem(CHALLENGES_KEY) || '{}');
+        return CHALLENGES.map(function(challenge){
+          return Object.assign({}, challenge, saved[challenge.id] || {});
+        });
+      } catch(e) {
+        return CHALLENGES;
+      }
+    }
+    
+    function saveChallenges(challenges){
+      var toSave = {};
+      challenges.forEach(function(challenge){
+        toSave[challenge.id] = {
+          progress: challenge.progress,
+          completed: challenge.completed
+        };
+      });
+      localStorage.setItem(CHALLENGES_KEY, JSON.stringify(toSave));
+    }
+    
+    function calculateUserData(){
+      var habits = getHabits();
+      var streaks = getStreaks();
+      var myDayData = getMyDayData();
+      
+      var data = {
+        habitsCompleted: 0,
+        maxStreak: 0,
+        streaks: streaks,
+        exercisesCompleted: parseInt(localStorage.getItem('eqv.exercises.completed') || '0'),
+        recipesCompleted: parseInt(localStorage.getItem('eqv.recipes.completed') || '0'),
+        perfectDays: 0,
+        perfectDaysStreak: 0,
+        earlyActivities: parseInt(localStorage.getItem('eqv.early.activities') || '0')
+      };
+      
+      // Count total habits completed
+      Object.keys(habits).forEach(function(date){
+        var dayHabits = habits[date];
+        var completedCount = Object.values(dayHabits).filter(Boolean).length;
+        data.habitsCompleted += completedCount;
+        if(completedCount === 6) data.perfectDays++;
+      });
+      
+      // Calculate max streak
+      data.maxStreak = Math.max(0, ...Object.values(streaks));
+      
+      return data;
+    }
+    
+    function checkAchievements(){
+      var userData = calculateUserData();
+      var earnedAchievements = getAchievements();
+      var newAchievements = [];
+      
+      ACHIEVEMENTS.forEach(function(achievement){
+        var alreadyEarned = earnedAchievements.some(function(earned){ 
+          return earned.id === achievement.id; 
+        });
+        
+        if(!alreadyEarned && achievement.condition(userData)){
+          var newAchievement = Object.assign({}, achievement, {
+            dateEarned: new Date().toISOString()
+          });
+          earnedAchievements.push(newAchievement);
+          newAchievements.push(newAchievement);
+        }
+      });
+      
+      if(newAchievements.length > 0){
+        saveAchievements(earnedAchievements);
+        newAchievements.forEach(function(achievement){
+          showAchievementUnlock(achievement);
+        });
+      }
+      
+      return newAchievements;
+    }
+    
+    function updateChallenges(){
+      var userData = calculateUserData();
+      var challenges = getChallenges();
+      var updated = false;
+      
+      challenges.forEach(function(challenge){
+        if(challenge.completed) return;
+        
+        var newProgress = challenge.checkCondition(userData);
+        if(newProgress !== challenge.progress){
+          challenge.progress = Math.min(newProgress, challenge.target);
+          updated = true;
+          
+          if(challenge.progress >= challenge.target){
+            challenge.completed = true;
+            if(typeof showToast === 'function'){
+              showToast('🎉 ¡Reto completado: ' + challenge.name + '!');
+            }
+          }
+        }
+      });
+      
+      if(updated){
+        saveChallenges(challenges);
+        renderChallenges();
+      }
+    }
+    
+    function showAchievementUnlock(achievement){
+      // Create confetti
+      createConfetti();
+      
+      // Show popup
+      var popup = document.createElement('div');
+      popup.className = 'achievement-popup';
+      popup.innerHTML = 
+        '<h3 style="color:var(--green); margin:0 0 8px 0">¡Logro Desbloqueado!</h3>' +
+        '<div style="font-size:48px; margin:16px 0">' + achievement.name.split(' ')[0] + '</div>' +
+        '<strong style="font-size:18px">' + achievement.name.substring(2) + '</strong>' +
+        '<p style="margin:8px 0 16px 0; color:var(--muted)">' + achievement.description + '</p>' +
+        '<div class="badge badge-' + achievement.type + '" style="padding:4px 12px; border-radius:999px; color:white; font-weight:600">' + 
+        (achievement.type === 'gold' ? '🥇 Oro' : achievement.type === 'silver' ? '🥈 Plata' : '🥉 Bronce') + 
+        '</div>';
+      
+      document.body.appendChild(popup);
+      
+      setTimeout(function(){
+        document.body.removeChild(popup);
+      }, 3000);
+    }
+    
+    function createConfetti(){
+      var celebration = document.createElement('div');
+      celebration.className = 'celebration';
+      
+      for(var i = 0; i < 50; i++){
+        var confetti = document.createElement('div');
+        confetti.className = 'confetti';
+        confetti.style.left = Math.random() * 100 + '%';
+        confetti.style.animationDelay = Math.random() * 2 + 's';
+        celebration.appendChild(confetti);
+      }
+      
+      document.body.appendChild(celebration);
+      
+      setTimeout(function(){
+        document.body.removeChild(celebration);
+      }, 3000);
+    }
+    
+    function renderChallenges(){
+      var challengesContainer = document.getElementById('active-challenges');
+      if(!challengesContainer) return;
+      
+      var challenges = getChallenges().filter(function(c){ return !c.completed; });
+      
+      challengesContainer.innerHTML = challenges.map(function(challenge, index){
+        var percentage = Math.round((challenge.progress / challenge.target) * 100);
+        return '<div class="card" style="animation:fadeInUp 0.4s ease both; animation-delay:' + (index * 100) + 'ms">' +
+               '  <div class="row between">' +
+               '    <strong>' + challenge.name + '</strong>' +
+               '    <span class="chip">' + challenge.progress + '/' + challenge.target + '</span>' +
+               '  </div>' +
+               '  <p class="hint mt-4">' + challenge.description + '</p>' +
+               '  <div class="challenge-progress">' +
+               '    <div class="bar" style="width:' + percentage + '%"></div>' +
+               '  </div>' +
+               '</div>';
+      }).join('');
+    }
+    
+    function renderAchievements(){
+      var earnedAchievements = getAchievements();
+      var recentContainer = document.getElementById('recent-achievements');
+      var countElement = document.getElementById('achievement-count');
+      var upcomingContainer = document.getElementById('upcoming-achievements');
+      
+      if(countElement){
+        countElement.textContent = earnedAchievements.length + ' desbloqueados';
+      }
+      
+      if(recentContainer){
+        var recent = earnedAchievements.slice(-3);
+        recentContainer.innerHTML = recent.map(function(achievement, index){
+          return '<div class="achievement-badge earned badge-' + achievement.type + '" style="width:80px; height:80px; animation:fadeInUp 0.4s ease both; animation-delay:' + (index * 100) + 'ms">' +
+                 '  <div style="padding:20px; font-size:24px">' + achievement.name.split(' ')[0] + '</div>' +
+                 '</div>';
+        }).join('');
+      }
+      
+      if(upcomingContainer){
+        var userData = calculateUserData();
+        var upcoming = ACHIEVEMENTS.filter(function(achievement){
+          var alreadyEarned = earnedAchievements.some(function(earned){ 
+            return earned.id === achievement.id; 
+          });
+          return !alreadyEarned;
+        }).slice(0, 3);
+        
+        upcomingContainer.innerHTML = upcoming.map(function(achievement, index){
+          return '<div class="row between" style="animation:fadeInUp 0.3s ease both; animation-delay:' + (index * 80) + 'ms">' +
+                 '  <div class="row">' +
+                 '    <div class="achievement-badge locked" style="width:40px; height:40px; margin-right:12px">' +
+                 '      <div style="padding:8px; font-size:16px">' + achievement.name.split(' ')[0] + '</div>' +
+                 '    </div>' +
+                 '    <div>' +
+                 '      <strong>' + achievement.name.substring(2) + '</strong>' +
+                 '      <p class="hint" style="margin:2px 0 0 0">' + achievement.description + '</p>' +
+                 '    </div>' +
+                 '  </div>' +
+                 '</div>';
+        }).join('');
+      }
+    }
+    
+    window.showAchievementGallery = function(){
+      var achievements = getAchievements();
+      var unlockedCount = achievements.length;
+      var totalCount = ACHIEVEMENTS.length;
+      
+      var galleryHTML = '<div style="background:rgba(0,0,0,0.8); position:fixed; top:0; left:0; width:100%; height:100%; z-index:9999; display:flex; align-items:center; justify-content:center; padding:20px;" onclick="this.remove()">' +
+        '<div style="background:white; border-radius:16px; padding:24px; max-width:90vw; max-height:90vh; overflow-y:auto; width:400px;" onclick="event.stopPropagation()">' +
+        '<div class="row between mb-16">' +
+        '<h3>🏆 Galería de Logros</h3>' +
+        '<button onclick="this.closest(\\'div\\').parentNode.remove()" style="background:none; border:none; font-size:24px; cursor:pointer;">×</button>' +
+        '</div>' +
+        '<p class="hint mb-16">Has desbloqueado ' + unlockedCount + ' de ' + totalCount + ' logros disponibles</p>';
+      
+      // Show unlocked achievements
+      if(unlockedCount > 0){
+        galleryHTML += '<div class="mb-16"><strong>🌟 Logros Desbloqueados</strong>';
+        achievements.forEach(function(achievement){
+          var ach = ACHIEVEMENTS.find(function(a){ return a.id === achievement.id; });
+          if(ach){
+            galleryHTML += '<div class="card mt-8" style="background:linear-gradient(135deg, var(--green), var(--yellow));">' +
+              '<div class="row">' +
+              '<div style="font-size:32px; margin-right:12px;">' + ach.icon + '</div>' +
+              '<div>' +
+              '<strong style="color:white;">' + ach.name + '</strong>' +
+              '<p style="color:rgba(255,255,255,0.9); margin:4px 0 0 0; font-size:14px;">' + ach.description + '</p>' +
+              '</div>' +
+              '</div>' +
+              '</div>';
+          }
+        });
+        galleryHTML += '</div>';
+      }
+      
+      // Show locked achievements
+      galleryHTML += '<div><strong>🔒 Por Desbloquear</strong>';
+      ACHIEVEMENTS.forEach(function(ach){
+        var isUnlocked = achievements.some(function(a){ return a.id === ach.id; });
+        if(!isUnlocked){
+          galleryHTML += '<div class="card mt-8" style="opacity:0.6; border:2px dashed #ccc;">' +
+            '<div class="row">' +
+            '<div style="font-size:32px; margin-right:12px; filter:grayscale(1);">🔒</div>' +
+            '<div>' +
+            '<strong style="color:#666;">???</strong>' +
+            '<p class="hint" style="margin:4px 0 0 0; font-size:14px;">' + ach.description + '</p>' +
+            '</div>' +
+            '</div>' +
+            '</div>';
+        }
+      });
+      galleryHTML += '</div></div></div>';
+      
+      document.body.insertAdjacentHTML('beforeend', galleryHTML);
+    };
+    
+    // Hook into existing systems
+    var originalUpdateHabitProgress = updateHabitProgress;
+    updateHabitProgress = function(){
+      originalUpdateHabitProgress();
+      checkAchievements();
+      updateChallenges();
+    };
+    
+    // Initialize on challenges screen
+    if(location.hash === '#challenges'){
+      setTimeout(function(){
+        renderChallenges();
+        renderAchievements();
+      }, 100);
+    }
+    
+    window.addEventListener('hashchange', function(){
+      if(location.hash === '#challenges'){
+        setTimeout(function(){
+          renderChallenges();
+          renderAchievements();
+        }, 100);
+      }
+    });
+    
+    // Garden customization based on preferences
+    function updateGardenTheme(){
+      var prefs = loadPrefs();
+      var focus = prefs.focus || 'balanced';
+      var energy = prefs.energy || 'mid';
+      
+      var gardens = document.querySelectorAll('.garden');
+      gardens.forEach(function(garden){
+        var stem = garden.querySelector('.stem');
+        var leafL = garden.querySelector('.leafL');
+        var leafR = garden.querySelector('.leafR');
+        var flower = garden.querySelector('.flower');
+        
+        // Theme based on focus
+        if(focus === 'workout'){
+          // Orange/red theme for workout focus
+          if(stem) stem.style.background = 'linear-gradient(180deg,#fb923c,#ea580c)';
+          if(leafL) leafL.style.background = '#fed7aa';
+          if(leafR) leafR.style.background = '#fed7aa';
+          if(flower) flower.style.background = 'radial-gradient(circle, #fb923c 30%, #f97316 31%)';
+          garden.style.background = 'linear-gradient(0deg,#fff7ed, transparent 60%)';
+        } else if(focus === 'nutrition'){
+          // Green theme for nutrition focus (default enhanced)
+          if(stem) stem.style.background = 'linear-gradient(180deg,#22c55e,#16a34a)';
+          if(leafL) leafL.style.background = '#bbf7d0';
+          if(leafR) leafR.style.background = '#bbf7d0';
+          if(flower) flower.style.background = 'radial-gradient(circle, #84cc16 30%, #65a30d 31%)';
+          garden.style.background = 'linear-gradient(0deg,#f0fdf4, transparent 60%)';
+        } else if(focus === 'mindfulness'){
+          // Purple/blue theme for mindfulness
+          if(stem) stem.style.background = 'linear-gradient(180deg,#8b5cf6,#7c3aed)';
+          if(leafL) leafL.style.background = '#ddd6fe';
+          if(leafR) leafR.style.background = '#ddd6fe';
+          if(flower) flower.style.background = 'radial-gradient(circle, #a855f7 30%, #9333ea 31%)';
+          garden.style.background = 'linear-gradient(0deg,#faf5ff, transparent 60%)';
+        } else {
+          // Balanced - rainbow theme
+          if(stem) stem.style.background = 'linear-gradient(180deg,#79df9e,#2ebf64)';
+          if(leafL) leafL.style.background = '#a7f3d0';
+          if(leafR) leafR.style.background = '#a7f3d0';
+          if(flower) flower.style.background = 'radial-gradient(circle, #ffd24d 30%, #ff8fb6 31%)';
+          garden.style.background = 'linear-gradient(0deg,#e9f9ef, transparent 60%)';
+        }
+        
+        // Size based on energy level
+        if(energy === 'high'){
+          garden.style.transform = 'scale(1.1)';
+        } else if(energy === 'low'){
+          garden.style.transform = 'scale(0.95)';
+        } else {
+          garden.style.transform = 'scale(1)';
+        }
+      });
+    }
+    
+    // Profile customization
+    function updateProfileCustomization(){
+      var prefs = loadPrefs();
+      var profileSection = document.getElementById('profile');
+      
+      if(!profileSection) return;
+      
+      // Update profile theme
+      var focus = prefs.focus || 'balanced';
+      var profileCard = profileSection.querySelector('.card');
+      
+      if(profileCard){
+        switch(focus){
+          case 'workout':
+            profileCard.style.background = 'linear-gradient(135deg, #fff7ed, #ffedd5)';
+            break;
+          case 'nutrition':
+            profileCard.style.background = 'linear-gradient(135deg, #f0fdf4, #dcfce7)';
+            break;
+          case 'mindfulness':
+            profileCard.style.background = 'linear-gradient(135deg, #faf5ff, #f3e8ff)';
+            break;
+          default:
+            profileCard.style.background = 'linear-gradient(135deg, #ffffff, #f8fbf6)';
+        }
+      }
+    }
+    
+    // Enhanced profile with metrics
+    function calculateMetrics(){
+      var userData = calculateUserData();
+      var prefs = loadPrefs();
+      
+      // Simulated user data for metrics
+      var weight = parseFloat(localStorage.getItem('eqv.weight') || '70');
+      var height = parseFloat(localStorage.getItem('eqv.height') || '170');
+      var age = parseFloat(localStorage.getItem('eqv.age') || '28');
+      
+      var heightInMeters = height / 100;
+      var bmi = weight / (heightInMeters * heightInMeters);
+      
+      // Calculate estimated calories burned from activities
+      var dailyCalories = 0;
+      if(userData.streaks.exercise > 0) dailyCalories += 150;
+      if(userData.streaks.water > 0) dailyCalories += 10; // Metabolic boost
+      
+      // Weekly progress simulation
+      var thisWeek = {
+        habitsCompleted: userData.habitsCompleted,
+        exercisesCompleted: userData.exercisesCompleted,
+        caloriesBurned: dailyCalories * 7,
+        avgHabitsPerDay: Math.round((userData.habitsCompleted / 7) * 10) / 10
+      };
+      
+      var lastWeek = {
+        habitsCompleted: Math.max(0, userData.habitsCompleted - Math.floor(Math.random() * 10) - 5),
+        exercisesCompleted: Math.max(0, userData.exercisesCompleted - Math.floor(Math.random() * 5) - 2),
+        caloriesBurned: Math.max(0, dailyCalories * 7 - Math.floor(Math.random() * 200) - 100),
+        avgHabitsPerDay: Math.max(0, Math.round(((userData.habitsCompleted - 10) / 7) * 10) / 10)
+      };
+      
+      return {
+        bmi: Math.round(bmi * 10) / 10,
+        weight: weight,
+        height: height,
+        age: age,
+        dailyCalories: dailyCalories,
+        thisWeek: thisWeek,
+        lastWeek: lastWeek,
+        improvement: {
+          habits: thisWeek.habitsCompleted - lastWeek.habitsCompleted,
+          exercises: thisWeek.exercisesCompleted - lastWeek.exercisesCompleted,
+          calories: thisWeek.caloriesBurned - lastWeek.caloriesBurned
+        }
+      };
+    }
+    
+    function renderProgressCharts(){
+      var metrics = calculateMetrics();
+      var progressSection = document.getElementById('progress');
+      
+      if(!progressSection) return;
+      
+      // Update progress section with real metrics
+      var progressGrid = progressSection.querySelector('.grid');
+      if(progressGrid){
+        var metricsHTML = 
+          '<div class="card">' +
+          '  <strong>Métricas de salud</strong>' +
+          '  <div class="grid cols-2 mt-8">' +
+          '    <div class="center">' +
+          '      <div style="font-size:24px; font-weight:800; color:var(--green)">' + metrics.bmi + '</div>' +
+          '      <div class="hint">IMC</div>' +
+          '    </div>' +
+          '    <div class="center">' +
+          '      <div style="font-size:24px; font-weight:800; color:var(--green)">' + metrics.dailyCalories + '</div>' +
+          '      <div class="hint">Cal/día</div>' +
+          '    </div>' +
+          '  </div>' +
+          '</div>' +
+          '<div class="card">' +
+          '  <strong>Esta semana vs anterior</strong>' +
+          '  <div class="grid mt-8" style="gap:8px">' +
+          '    <div class="row between">' +
+          '      <span>Hábitos completados</span>' +
+          '      <div class="row">' +
+          '        <span style="margin-right:8px">' + metrics.thisWeek.habitsCompleted + '</span>' +
+          '        <span class="chip ' + (metrics.improvement.habits >= 0 ? 'badge-habit' : '') + '" style="font-size:12px">' +
+          '          ' + (metrics.improvement.habits >= 0 ? '+' : '') + metrics.improvement.habits +
+          '        </span>' +
+          '      </div>' +
+          '    </div>' +
+          '    <div class="row between">' +
+          '      <span>Ejercicios</span>' +
+          '      <div class="row">' +
+          '        <span style="margin-right:8px">' + metrics.thisWeek.exercisesCompleted + '</span>' +
+          '        <span class="chip ' + (metrics.improvement.exercises >= 0 ? 'badge-habit' : '') + '" style="font-size:12px">' +
+          '          ' + (metrics.improvement.exercises >= 0 ? '+' : '') + metrics.improvement.exercises +
+          '        </span>' +
+          '      </div>' +
+          '    </div>' +
+          '    <div class="row between">' +
+          '      <span>Calorías quemadas</span>' +
+          '      <div class="row">' +
+          '        <span style="margin-right:8px">' + metrics.thisWeek.caloriesBurned + '</span>' +
+          '        <span class="chip ' + (metrics.improvement.calories >= 0 ? 'badge-habit' : '') + '" style="font-size:12px">' +
+          '          ' + (metrics.improvement.calories >= 0 ? '+' : '') + metrics.improvement.calories +
+          '        </span>' +
+          '      </div>' +
+          '    </div>' +
+          '  </div>' +
+          '</div>';
+        
+        // Insert metrics before existing content
+        var existingContent = progressGrid.innerHTML;
+        progressGrid.innerHTML = metricsHTML + existingContent;
+      }
+    }
+    
+    // Hook theme updates to preference changes
+    var originalSavePrefs = savePrefs;
+    window.savePrefs = function(prefs){
+      originalSavePrefs(prefs);
+      setTimeout(function(){
+        updateGardenTheme();
+        updateProfileCustomization();
+      }, 100);
+    };
+    
+    // Initialize demo data for impressive presentation
+    function initializeDemoData(){
+      // Check if this is first run
+      var hasData = localStorage.getItem(HABITS_KEY) || localStorage.getItem(STREAKS_KEY);
+      
+      if(!hasData){
+        // Create realistic demo data
+        var demoHabits = {};
+        var demoStreaks = {
+          water: 5,
+          stretch: 3,
+          breathing: 2,
+          dinner: 4,
+          sleep: 6,
+          meditation: 2
+        };
+        
+        // Generate habit data for last 7 days
+        var today = new Date();
+        for(var i = 6; i >= 0; i--){
+          var date = new Date(today.getTime() - (i * 24 * 60 * 60 * 1000));
+          var dateString = date.toDateString();
+          
+          // Simulate realistic completion patterns
+          var completionRate = Math.random() * 0.4 + 0.5; // 50-90% completion
+          demoHabits[dateString] = {
+            water: Math.random() < (completionRate + 0.1),
+            stretch: Math.random() < completionRate,
+            breathing: Math.random() < (completionRate - 0.1),
+            dinner: Math.random() < completionRate,
+            sleep: Math.random() < (completionRate + 0.15),
+            meditation: Math.random() < (completionRate - 0.15)
+          };
+        }
+        
+        // Ensure today has some progress to show immediate results
+        var todayString = today.toDateString();
+        demoHabits[todayString] = {
+          water: true,
+          stretch: true,
+          breathing: false,
+          dinner: false,
+          sleep: true,
+          meditation: false
+        };
+        
+        saveHabits(demoHabits);
+        saveStreaks(demoStreaks);
+        
+        // Add some demo achievements
+        var demoAchievements = [
+          {
+            id: 'first_habit',
+            name: '🌱 Primer Paso',
+            description: 'Completa tu primer hábito',
+            type: 'bronze',
+            dateEarned: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString()
+          },
+          {
+            id: 'hydration_hero',
+            name: '💧 Héroe de la Hidratación',
+            description: 'Bebe agua 10 días seguidos',
+            type: 'silver',
+            dateEarned: new Date(Date.now() - 1 * 24 * 60 * 60 * 1000).toISOString()
+          }
+        ];
+        
+        saveAchievements(demoAchievements);
+        
+        // Initialize demo My Day data
+        var demoMyDay = {};
+        demoMyDay[todayString] = {
+          water: true,
+          meals: false,
+          exercise: true,
+          rest: false
+        };
+        saveMyDayData(demoMyDay);
+        
+        // Add demo challenge progress
+        var demoChallenges = {
+          'hydration_7days': { progress: 5, completed: false },
+          'exercise_20times': { progress: 12, completed: false },
+          'perfect_week': { progress: 2, completed: false }
+        };
+        localStorage.setItem(CHALLENGES_KEY, JSON.stringify(demoChallenges));
+        
+        // Add some demo metrics
+        localStorage.setItem('eqv.weight', '68');
+        localStorage.setItem('eqv.height', '165');
+        localStorage.setItem('eqv.age', '26');
+        localStorage.setItem('eqv.exercises.completed', '18');
+        localStorage.setItem('eqv.recipes.completed', '7');
+        
+        // Add demo reminders
+        var demoReminders = [
+          {
+            text: 'Beber agua',
+            date: new Date(today.getTime() + 2 * 60 * 60 * 1000).toISOString() // 2 hours from now
+          },
+          {
+            text: 'Caminata vespertina',
+            date: new Date(today.getTime() + 6 * 60 * 60 * 1000).toISOString() // 6 hours from now
+          }
+        ];
+        saveReminders(demoReminders);
+        
+        // Add search history
+        var demoSearchHistory = ['cardio', 'ensalada', 'meditación', 'yoga'];
+        localStorage.setItem(SEARCH_HISTORY_KEY, JSON.stringify(demoSearchHistory));
+        
+        // Show welcome message
+        setTimeout(function(){
+          if(typeof showToast === 'function'){
+            showToast('🌱 ¡Bienvenido! Tu jardín está creciendo');
+          }
+        }, 2000);
+      }
+    }
+    
+    // Enhanced garden visual with more dramatic growth
+    function updateGardenVisualEnhanced(percentage){
+      var gardens = document.querySelectorAll('.garden');
+      gardens.forEach(function(garden){
+        var stem = garden.querySelector('.stem');
+        var leafL = garden.querySelector('.leafL');
+        var leafR = garden.querySelector('.leafR');
+        var flower = garden.querySelector('.flower');
+        
+        if(stem) {
+          // More dramatic height changes
+          var height = Math.max(30, percentage * 1.5) + 'px';
+          stem.style.height = height;
+          stem.style.transition = 'height 0.8s ease';
+        }
+        
+        // Earlier leaf appearance with opacity transitions
+        if(percentage >= 25) {
+          if(leafL) {
+            leafL.style.opacity = Math.min(1, (percentage - 25) / 40).toString();
+            leafL.style.transform = 'rotate(-28deg) scale(' + Math.min(1, (percentage - 20) / 50) + ')';
+            leafL.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+          }
+          if(leafR) {
+            leafR.style.opacity = Math.min(1, (percentage - 25) / 40).toString();
+            leafR.style.transform = 'rotate(28deg) scale(' + Math.min(1, (percentage - 20) / 50) + ')';
+            leafR.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+          }
+        } else {
+          if(leafL) leafL.style.opacity = '0.2';
+          if(leafR) leafR.style.opacity = '0.2';
+        }
+        
+        // Earlier flower with size scaling
+        if(percentage >= 60) {
+          if(flower) {
+            flower.style.opacity = Math.min(1, (percentage - 60) / 30).toString();
+            flower.style.transform = 'scale(' + Math.min(1, (percentage - 50) / 40) + ')';
+            flower.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            
+            // Add sparkle effect for high progress
+            if(percentage >= 85 && !flower.classList.contains('sparkle-added')){
+              flower.style.boxShadow = '0 0 20px rgba(255, 210, 77, 0.6)';
+              flower.classList.add('sparkle-added');
+            }
+          }
+        } else {
+          if(flower) flower.style.opacity = '0.1';
+        }
+        
+        // Add growing particle effects
+        if(percentage >= 50 && !garden.classList.contains('growing-effects')){
+          garden.classList.add('growing-effects');
+          // Add subtle glow to garden
+          garden.style.boxShadow = 'inset 0 0 20px rgba(46, 191, 100, 0.1)';
+        }
+      });
+    }
+    
+    // Override the original garden visual function
+    updateGardenVisual = updateGardenVisualEnhanced;
+    
+    // Initialize demo data
+    initializeDemoData();
+    
+    // Update habit progress to show garden growth
+    setTimeout(function(){
+      updateHabitProgress();
+      updateWorkoutDetail(); // Initialize workout detail
+      
+      // Ensure all images are visible
+      document.querySelectorAll('img[src*="assets/imagenes"]').forEach(function(img){
+        img.style.opacity = '1';
+        img.style.display = 'block';
+      });
+    }, 200);
+    
+    // Initialize themes
+    updateGardenTheme();
+    updateProfileCustomization();
+    
+    // Initialize on relevant screens
+    if(location.hash === '#progress'){
+      setTimeout(renderProgressCharts, 100);
+    }
+    
+    window.addEventListener('hashchange', function(){
+      if(location.hash === '#progress'){
+        setTimeout(renderProgressCharts, 100);
+      }
+      if(location.hash === '#profile'){
+        setTimeout(updateProfileCustomization, 100);
+      }
+      if(location.hash === '' || location.hash === '#home'){
+        setTimeout(updateHabitProgress, 100);
+      }
+    });
+    
+    // Progressive WebP swap (no 404 risk)
+    document.querySelectorAll('img[data-webp]').forEach(function(img){
+      var webp=img.getAttribute('data-webp'); if(!webp) return;
+      var test=new Image();
+      test.onload=function(){ img.src=webp; setTimeout(function(){ img.classList.add('loaded'); }, 200); };
+      test.src=webp;
+    });
+    
+
+    // Simple client-side recommendations based on preferences
+    var KEY='eqv.prefs';
+    function loadPrefs(){ try{ return JSON.parse(localStorage.getItem(KEY)||'{}'); }catch(e){ return {}; } }
+    function savePrefs(p){ localStorage.setItem(KEY, JSON.stringify(p)); }
+    function applyPrefsToForm(){
+      var p=loadPrefs();
+      var t=document.getElementById('pref-time');
+      var e=document.getElementById('pref-energy');
+      var f=document.getElementById('pref-focus');
+      if(!t||!e||!f) return;
+      if(p.time) t.value=String(p.time);
+      if(p.energy) e.value=p.energy;
+      if(p.focus) f.value=p.focus;
+    }
+    function genRecos(){
+      var list=document.getElementById('reco-list'); if(!list) return;
+      var p=loadPrefs();
+      var time=parseInt(p.time||20,10);
+      var energy=p.energy||'mid';
+      var focus=p.focus||'balanced';
+      var items=[];
+      // Workout suggestion
+      if(focus==='workout' || focus==='balanced'){
+        var wDur = time<=15? (time>=12? time: 12) : (time>=30? 30: 20);
+        var wIcon = (energy==='low')? 'stretch.svg' : (energy==='high'? 'dumbbell.svg':'run.svg');
+        var eLabel = (energy==='high')? 'intenso' : (energy==='low'? 'suave' : 'moderado');
+        items.push({href:'#workout', target:'#workouts', kind:'workout', time:wDur, energy:energy, eLabel:eLabel, icon:wIcon, label:'Ejercicio '+wDur+'m'});
+      }
+      // Recipe suggestion
+      if(focus==='nutrition' || focus==='balanced'){
+        var rTime = time<=10? 'rápida': (time<=20? 'media':'completa');
+        items.push({href:'#recipes', target:'#recipes', kind:'recipe', recipe:rTime, icon:'bowl.svg', label:'Receta '+rTime});
+      }
+      // Mindfulness suggestion
+      if(focus==='mindfulness' || focus==='balanced'){
+        var mDur = time<=10? 5 : 10;
+        items.push({href:'#mindfulness', target:'#mindfulness', kind:'mindfulness', mind:mDur, icon:'meditate.svg', label:'Mindfulness '+mDur+'m'});
+      }
+      // Render (max 3)
+      list.innerHTML = items.slice(0,3).map(function(it){
+        var moreTarget = it.target || it.href;
+        var attrs = ' data-target="'+(moreTarget.replace('#',''))+'" data-kind="'+it.kind+'"'+
+                    (it.time? ' data-time="'+it.time+'"':'')+
+                    (it.energy? ' data-energy="'+it.energy+'"':'')+
+                    (it.recipe? ' data-recipe="'+it.recipe+'"':'')+
+                    (it.mind? ' data-mind="'+it.mind+'"':'');
+        // Precompute add-to-day metadata
+        var addKind = it.kind||'';
+        var addTitle = (it.kind==='workout')? 'Ejercicio' : (it.kind==='recipe'? 'Receta '+(it.recipe||'') : 'Mindfulness');
+        var addMeta = (it.kind==='workout')? (String(it.time||'' )+'m') : (it.kind==='recipe'? (it.recipe||'') : (String(it.mind||'')+'m'));
+        var addAttrs = ' data-action="add-day" data-kind="'+addKind+'" data-title="'+addTitle+'" data-meta="'+addMeta+'"';
+        var energyBadge = (it.kind==='workout' && it.eLabel)? ('<span class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> '+it.eLabel+'</span>') : '';
+        return '<div class="card center">\n'+
+                '  <a href="'+it.href+'" aria-label="Abrir"><img class="icon" src="assets/icons/'+it.icon+'" alt="" /></a>\n'+
+                '  <div class="caption">'+it.label+' '+energyBadge+'</div>\n'+
+                '  <div class="reco-actions">\n'+
+                '    <a class="chip" href="'+it.href+'">Ir</a>\n'+
+                '    <a class="chip" href="'+moreTarget+'" data-action="more"'+attrs+'>Ver más</a>\n'+
+                '    <a class="chip" href="#myday"'+addAttrs+'>Añadir</a>\n'+
+                '  </div>\n'+
+                '</div>';
+      }).join('');
+      // Delegate clicks on "Ver más"
+      list.addEventListener('click', function(ev){
+        var a=ev.target.closest('a[data-action="more"]');
+        if(!a) return;
+        var filter={ target:a.getAttribute('data-target'), kind:a.getAttribute('data-kind') };
+        if(a.dataset.time) filter.time=parseInt(a.dataset.time,10);
+        if(a.dataset.energy) filter.energy=a.dataset.energy;
+        if(a.dataset.recipe) filter.recipe=a.dataset.recipe;
+        if(a.dataset.mind) filter.mind=parseInt(a.dataset.mind,10);
+        localStorage.setItem('eqv.filter', JSON.stringify(filter));
+      }, { once:true });
+    }
+    function applyFilter(){
+      var raw=localStorage.getItem('eqv.filter'); if(!raw) return;
+      var f; try{ f=JSON.parse(raw);}catch(e){ return; }
+      var hash = (location.hash||'').replace('#','');
+      if(!f.target || f.target!==hash) return;
+      if(f.kind==='workout'){
+        var cont=document.getElementById('workout-filters');
+        if(cont){
+          var msg=document.createElement('span'); msg.className='chip';
+          var diff=(f.energy==='high')? 'Media':'Fácil';
+          msg.textContent='Filtro: '+(f.time||'')+'m · '+diff;
+          cont.insertBefore(msg, cont.firstChild);
+          var chips=cont.querySelectorAll('.chip.selectable');
+          chips.forEach(function(c){
+            var txt=c.textContent.trim();
+            if(txt.includes('10–30m')) c.setAttribute('aria-pressed', (f.time<=20)?'true':'false');
+            if(txt.includes('30–45m')) c.setAttribute('aria-pressed', (f.time>20)?'true':'false');
+            if(txt.includes('Fácil')) c.setAttribute('aria-pressed', (f.energy!=='high')?'true':'false');
+            if(txt.includes('Media')) c.setAttribute('aria-pressed', (f.energy==='high')?'true':'false');
+          });
+        }
+        // Reorder workout grid by energy preference
+        var wg=document.getElementById('workout-grid');
+        if(wg){
+          if(!wg.dataset.orig){ wg.dataset.orig = wg.innerHTML; }
+          var cards=[].slice.call(wg.querySelectorAll('a.card'));
+          var orderHigh=['Fuerza','Cardio','Yoga','Estiramientos'];
+          var orderMid=['Cardio','Fuerza','Yoga','Estiramientos'];
+          var orderLow=['Yoga','Estiramientos','Cardio','Fuerza'];
+          var pref = (f.energy==='high')? orderHigh : (f.energy==='low'? orderLow : orderMid);
+          cards.sort(function(a,b){
+            var ta=(a.querySelector('strong')||{}).textContent||'';
+            var tb=(b.querySelector('strong')||{}).textContent||'';
+            return pref.indexOf(ta) - pref.indexOf(tb);
+          });
+          cards.forEach(function(c,i){
+            c.style.animationDelay = (i*40)+'ms';
+            wg.appendChild(c);
+          });
+          wg.classList.add('reorder');
+          setTimeout(function(){ wg.classList.remove('reorder'); cards.forEach(function(c){ c.style.animationDelay=''; }); }, 500);
+        }
+        // Add clear filter chip
+        var hW=document.getElementById('h-wl');
+        if(hW){ var rowW=document.createElement('div'); rowW.id='workout-filter-banner'; rowW.className='row mt-8';
+          var clear=document.createElement('a'); clear.className='chip'; clear.href='#workouts';
+          clear.setAttribute('data-action','clear-filter'); clear.setAttribute('data-kind','workout'); clear.setAttribute('data-target','workouts');
+          clear.textContent='Limpiar filtro'; rowW.appendChild(clear);
+          var edit=document.createElement('a'); edit.className='chip'; edit.href='#settings'; edit.textContent='Editar preferencias'; rowW.appendChild(edit);
+          hW.parentNode.insertBefore(rowW, hW.nextSibling); }
+      }
+      if(f.kind==='recipe'){
+        var h=document.getElementById('h-rl');
+        if(h){ var row=document.createElement('div'); row.id='recipes-filter-banner'; row.className='row mt-8';
+          var chip=document.createElement('span'); chip.className='chip'; chip.textContent='Filtro: '+(f.recipe||'');
+          row.appendChild(chip);
+          var clearR=document.createElement('a'); clearR.className='chip'; clearR.href='#recipes';
+          clearR.setAttribute('data-action','clear-filter'); clearR.setAttribute('data-kind','recipe'); clearR.setAttribute('data-target','recipes');
+          clearR.textContent='Limpiar filtro'; row.appendChild(clearR);
+          var editR=document.createElement('a'); editR.className='chip'; editR.href='#settings'; editR.textContent='Editar preferencias'; row.appendChild(editR);
+          h.parentNode.insertBefore(row, h.nextSibling); }
+        // Reorder recipes grid by duration
+        var rg=document.getElementById('recipes-grid');
+        if(rg){
+          if(!rg.dataset.orig){ rg.dataset.orig = rg.innerHTML; }
+          var cards=[].slice.call(rg.querySelectorAll('a.card'));
+          function minutes(el){
+            var badge=el.querySelector('.badge:last-child');
+            if(!badge) return 999;
+            var m=(badge.textContent.match(/(\d+)m/)||[])[1];
+            return m? parseInt(m,10): 999;
+          }
+          var limit = (f.recipe==='rápida')? 10 : (f.recipe==='media'? 20 : 999);
+          cards.sort(function(a,b){
+            var ma=minutes(a), mb=minutes(b);
+            var pa = (ma<=limit)? 0:1;
+            var pb = (mb<=limit)? 0:1;
+            if(pa!==pb) return pa-pb;
+            return ma-mb;
+          });
+          cards.forEach(function(c,i){
+            c.style.animationDelay = (i*40)+'ms';
+            rg.appendChild(c);
+          });
+          rg.classList.add('reorder');
+          setTimeout(function(){ rg.classList.remove('reorder'); cards.forEach(function(c){ c.style.animationDelay=''; }); }, 500);
+        }
+      }
+      if(f.kind==='mindfulness'){
+        var hm=document.getElementById('h-min');
+        if(hm){ var rowm=document.createElement('div'); rowm.id='mind-filter-banner'; rowm.className='row mt-8';
+          var chipm=document.createElement('span'); chipm.className='chip'; chipm.textContent='Filtro: '+(f.mind||'')+'m';
+          rowm.appendChild(chipm);
+          var clearM=document.createElement('a'); clearM.className='chip'; clearM.href='#mindfulness';
+          clearM.setAttribute('data-action','clear-filter'); clearM.setAttribute('data-kind','mindfulness'); clearM.setAttribute('data-target','mindfulness');
+          clearM.textContent='Limpiar filtro'; rowm.appendChild(clearM);
+          var editM=document.createElement('a'); editM.className='chip'; editM.href='#settings'; editM.textContent='Editar preferencias'; rowm.appendChild(editM);
+          hm.parentNode.insertBefore(rowm, hm.nextSibling); }
+      }
+      localStorage.removeItem('eqv.filter');
+      // show toast once per application
+      if(typeof showToast==='function'){ showToast('Filtro aplicado'); }
+    }
+
+    // --- Dynamic workout detail system ---
+    function updateWorkoutDetail(){
+      var selected = localStorage.getItem('eqv.selected-workout');
+      var workout;
+      
+      if(!selected) {
+        // Default workout data if none selected
+        workout = {
+          type: 'cardio',
+          title: 'Rutina de Cardio',
+          time: '15m',
+          calories: '220',
+          level: 'Fácil'
+        };
+      } else {
+        try{
+          workout = JSON.parse(selected);
+        }catch(e){
+          // Fallback if parsing fails
+          workout = {
+            type: 'cardio',
+            title: 'Rutina de Cardio', 
+            time: '15m',
+            calories: '220',
+            level: 'Fácil'
+          };
+        }
+      }
+      
+      var img = document.getElementById('workout-image');
+      var title = document.getElementById('h-wo');
+      var time = document.getElementById('workout-time');
+      var calories = document.getElementById('workout-calories');
+      var level = document.getElementById('workout-level');
+      
+      if(img) {
+        var imgPath = 'assets/imagenes/ejercicios/' + workout.type + '.jpg';
+        console.log('Loading workout image:', imgPath);
+        
+        // Create a test image to verify the path works
+        var testImg = new Image();
+        testImg.onload = function(){
+          img.src = imgPath;
+          img.style.background = '';
+          console.log('Image loaded successfully');
+        };
+        testImg.onerror = function(){
+          console.log('Image failed to load, using fallback');
+          img.style.background = 'linear-gradient(135deg, var(--green), var(--yellow))';
+          img.style.display = 'flex';
+          img.style.alignItems = 'center';
+          img.style.justifyContent = 'center';
+          img.style.color = 'white';
+          img.style.fontSize = '48px';
+          img.innerHTML = '🏋️‍♀️';
+        };
+        testImg.src = imgPath;
+        
+        img.alt = workout.title;
+        img.style.display = 'block';
+      }
+      if(title) title.textContent = workout.title;
+      if(time) time.innerHTML = '<img class="icon" src="assets/icons/timer.svg" alt="" /> ' + workout.time;
+      if(calories) calories.innerHTML = '<img class="icon" src="assets/icons/flame.svg" alt="" /> ~' + workout.calories + ' kcal';
+      if(level) level.innerHTML = '<img class="icon" src="assets/icons/level.svg" alt="" /> ' + workout.level;
+    }
+    
+    // Handle workout selection
+    document.addEventListener('click', function(ev){
+      var workoutLink = ev.target.closest('a[data-workout]');
+      if(workoutLink){
+        var workoutData = {
+          type: workoutLink.getAttribute('data-workout'),
+          title: workoutLink.getAttribute('data-title'),
+          time: workoutLink.getAttribute('data-time'),
+          calories: workoutLink.getAttribute('data-calories'),
+          level: workoutLink.getAttribute('data-level')
+        };
+        localStorage.setItem('eqv.selected-workout', JSON.stringify(workoutData));
+      }
+    });
+    
+    // Update workout detail when navigating to workout screen
+    window.addEventListener('hashchange', function(){
+      if(location.hash === '#workout'){
+        updateWorkoutDetail();
+      }
+    });
+    
+    // Initialize workout detail on page load
+    if(location.hash === '#workout'){
+      updateWorkoutDetail();
+    }
+
+    // Global clear filter handler
+    document.addEventListener('click', function(ev){
+      var a=ev.target.closest('a[data-action="clear-filter"]');
+      if(!a) return;
+      ev.preventDefault();
+      var kind=a.getAttribute('data-kind');
+      if(kind==='workout'){
+        var wg=document.getElementById('workout-grid'); if(wg && wg.dataset.orig){ wg.innerHTML = wg.dataset.orig; }
+        var cont=document.getElementById('workout-filters');
+        if(cont){
+          var chips=cont.querySelectorAll('.chip.selectable');
+          chips.forEach(function(c){ var txt=c.textContent.trim();
+            if(txt.includes('10–30m')) c.setAttribute('aria-pressed','true');
+            if(txt.includes('30–45m')) c.setAttribute('aria-pressed','false');
+            if(txt.includes('Fácil')) c.setAttribute('aria-pressed','true');
+            if(txt.includes('Media')) c.setAttribute('aria-pressed','false');
+          });
+        }
+        var banner=document.getElementById('workout-filter-banner'); if(banner) banner.remove();
+        if(typeof showToast==='function'){ showToast('Filtro limpiado'); }
+        location.hash='#workouts';
+        // animate restored
+        if(wg){
+          var cards=[].slice.call(wg.querySelectorAll('a.card'));
+          cards.forEach(function(c,i){ c.style.animationDelay=(i*40)+'ms'; });
+          wg.classList.add('reorder');
+          setTimeout(function(){ wg.classList.remove('reorder'); cards.forEach(function(c){ c.style.animationDelay=''; }); }, 500);
+        }
+      }
+      if(kind==='recipe'){
+        var rg=document.getElementById('recipes-grid'); if(rg && rg.dataset.orig){ rg.innerHTML = rg.dataset.orig; }
+        var bannerR=document.getElementById('recipes-filter-banner'); if(bannerR) bannerR.remove();
+        if(typeof showToast==='function'){ showToast('Filtro limpiado'); }
+        location.hash='#recipes';
+        if(rg){
+          var rc=[].slice.call(rg.querySelectorAll('a.card'));
+          rc.forEach(function(c,i){ c.style.animationDelay=(i*40)+'ms'; });
+          rg.classList.add('reorder');
+          setTimeout(function(){ rg.classList.remove('reorder'); rc.forEach(function(c){ c.style.animationDelay=''; }); }, 500);
+        }
+      }
+      if(kind==='mindfulness'){
+        var bannerM=document.getElementById('mind-filter-banner'); if(bannerM) bannerM.remove();
+        if(typeof showToast==='function'){ showToast('Filtro limpiado'); }
+        location.hash='#mindfulness';
+      }
+    });
+    // Wire save button
+    var save=document.getElementById('save-prefs');
+    function showToast(msg){
+      var t=document.getElementById('toast'); if(!t) return;
+      t.textContent=msg; t.classList.add('show');
+      clearTimeout(window.__toastTimer__);
+      window.__toastTimer__ = setTimeout(function(){ t.classList.remove('show'); }, 1800);
+    }
+    if(save){ save.addEventListener('click', function(){
+      var t=document.getElementById('pref-time');
+      var e=document.getElementById('pref-energy');
+      var f=document.getElementById('pref-focus');
+      var prefs={ time: parseInt(t.value,10), energy: e.value, focus: f.value };
+      savePrefs(prefs);
+      genRecos();
+      showToast('Preferencias guardadas');
+    }); }
+    // Init
+    applyPrefsToForm();
+    genRecos();
+    applyFilter();
+    window.addEventListener('hashchange', applyFilter);
+
+    // --- Global search overlay ---
+    var openBtn=document.getElementById('open-search');
+    var ov=document.getElementById('search');
+    var input=document.getElementById('search-input');
+    var results=(document.getElementById('search-results')||{}).querySelector? document.getElementById('search-results').querySelector('ul'):null;
+    function openSearch(){ if(!ov) return; ov.classList.add('show'); setTimeout(function(){ input && input.focus(); }, 10); buildIndex(); renderResults(''); }
+    function closeSearch(){ if(!ov) return; ov.classList.remove('show'); }
+    if(openBtn){ openBtn.addEventListener('click', function(ev){ ev.preventDefault(); openSearch(); }); }
+    var closeBtn=document.getElementById('close-search'); if(closeBtn){ closeBtn.addEventListener('click', function(ev){ ev.preventDefault(); closeSearch(); }); }
+    if(ov){ ov.addEventListener('click', function(ev){ if(ev.target===ov) closeSearch(); }); }
+    document.addEventListener('keydown', function(ev){ if(ev.key==='Escape' && ov && ov.classList.contains('show')) closeSearch(); });
+    var INDEX=[];
+    function buildIndex(){ INDEX=[];
+      // workouts
+      document.querySelectorAll('#workout-grid a.card').forEach(function(a){ var t=(a.querySelector('strong')||{}).textContent||''; if(t) INDEX.push({label:t, target:'#workout', icon:'dumbbell.svg', kind:'workout'}); });
+      // recipes
+      document.querySelectorAll('#recipes-grid a.card strong').forEach(function(s){ if(s.textContent) INDEX.push({label:s.textContent, target:'#recipe', icon:'bowl.svg', kind:'recipe'}); });
+      // mindfulness (chips)
+      document.querySelectorAll('#mindfulness .card.grid a.chip').forEach(function(c){ if(c.textContent) INDEX.push({label:c.textContent, target:'#mindfulness', icon:'meditate.svg', kind:'mindfulness'}); });
+      // My Day existing items
+      try{
+        var day=JSON.parse(localStorage.getItem('eqv.day')||'[]');
+        day.forEach(function(it){
+          var icon = it.kind==='workout'?'dumbbell.svg':(it.kind==='recipe'?'bowl.svg':'meditate.svg');
+          INDEX.push({label:(it.title||'Mi día'), target:'#myday', icon:icon, kind:'day'});
+        });
+      }catch(e){}
+    }
+    function renderResults(q){ if(!results) return; var qq=(q||'').toLowerCase();
+      var items = INDEX.filter(function(it){ return !qq || it.label.toLowerCase().includes(qq); }).slice(0,12);
+      var prefs = (typeof loadPrefs==='function')? loadPrefs() : {};
+      var tPref = parseInt(prefs.time||20,10);
+      var ePref = (prefs.energy||'mid');
+      // Prioritize by energy: high → workout, low → mindfulness
+      items.sort(function(a,b){
+        function rank(it){
+          if(ePref==='high' && it.kind==='workout') return 0;
+          if(ePref==='low' && it.kind==='mindfulness') return 0;
+          return 1;
+        }
+        return rank(a)-rank(b);
+      });
+      results.innerHTML = items.map(function(it){
+        var add = '';
+        var metaTxt = '';
+        var metaIcon = '';
+        var energyBadge = '';
+        var iconName = it.icon || '';
+        if(it.kind==='workout'){
+          iconName = (ePref==='low')? 'stretch.svg' : (ePref==='high'? 'dumbbell.svg' : 'run.svg');
+        }
+        if(it.kind==='workout' || it.kind==='recipe' || it.kind==='mindfulness'){
+          if(it.kind==='workout'){
+            var wDur = (tPref<=15)? (tPref>=12? tPref: 12) : (tPref>=30? 30 : 20);
+            metaTxt = wDur+'m';
+            metaIcon = 'timer.svg';
+            var eLabel = (ePref==='high')? 'intenso' : (ePref==='low'? 'suave' : 'moderado');
+            energyBadge = '<span class="badge"><img class="icon" src="assets/icons/level.svg" alt="" /> '+eLabel+'</span>';
+          } else if(it.kind==='recipe'){
+            metaTxt = (tPref<=10)? 'rápida' : (tPref<=20? 'media':'completa');
+            metaIcon = '';
+          } else { // mindfulness
+            var mDur = (tPref<=10)? 5 : 10;
+            metaTxt = mDur+'m';
+            metaIcon = 'timer.svg';
+          }
+          add = '<a class="chip" href="#myday" data-action="add-day" data-kind="'+it.kind+'" data-title="'+it.label+'" data-meta="'+metaTxt+'">Añadir</a>';
+        } else if(it.kind==='day') {
+          metaTxt = 'Mi día';
+        }
+        var badge = metaTxt ? ('<span class="badge">'+ (metaIcon? '<img class="icon" src="assets/icons/'+metaIcon+'" alt="" />':'') + ' '+metaTxt+'</span>') : '';
+        return '<li>\n'
+          + ' <div class="row between">\n'
+          + '  <a href="'+it.target+'" class="row">\n'
+          + '    <img class="icon" src="assets/icons/'+iconName+'" alt="" />\n'
+          + '    <span>'+it.label+'</span>\n'
+          +      badge + (energyBadge? ('\n    '+energyBadge) : '') + '\n'
+          + '  </a>\n'
+          + '  <div class="actions">'+add+'</div>\n'
+          + ' </div>\n'
+          + '</li>';
+      }).join('');
+    }
+    if(input){ input.addEventListener('input', function(){ renderResults(input.value); }); }
+
+    // --- My Day agenda ---
+    var DAY='eqv.day';
+    function dayLoad(){ try{return JSON.parse(localStorage.getItem(DAY)||'[]');}catch(e){return [];} }
+    function daySave(list){ localStorage.setItem(DAY, JSON.stringify(list)); }
+    function dayRender(){
+      var ul=document.getElementById('day-list'); if(!ul) return;
+      var empty=document.getElementById('day-empty');
+      var items=dayLoad();
+      ul.innerHTML = items.map(function(it,idx){
+        var icon = it.kind==='workout'?'dumbbell.svg':(it.kind==='recipe'?'bowl.svg':'meditate.svg');
+        var meta = it.meta? ' · '+it.meta : '';
+        return '<li class="list-item" data-idx="'+idx+'" draggable="true">\n'
+         + ' <div class="row">\n'
+         + '  <img class="icon" src="assets/icons/'+icon+'" alt="" />\n'
+         + '  <span class="title">'+it.title+meta+'</span>\n'
+         + ' </div>\n'
+         + ' <div class="actions">\n'
+         + '  <a href="#myday" class="btn small" data-action="done">Hecho</a>\n'
+         + '  <a href="#myday" class="btn small alt" data-action="remove">Quitar</a>\n'
+         + ' </div>\n'
+         + '</li>';
+      }).join('');
+      if(empty){ empty.style.display = items.length? 'none':'block'; }
+      dayBindDnD();
+    }
+    // Drag & drop reordering for Mi Día
+    function dayBindDnD(){
+      var ul=document.getElementById('day-list'); if(!ul) return;
+      var draggedIdx=null;
+      ul.querySelectorAll('li.list-item').forEach(function(li){
+        li.addEventListener('dragstart', function(ev){
+          draggedIdx = parseInt(li.dataset.idx,10);
+          li.classList.add('dragging');
+          ev.dataTransfer.effectAllowed='move';
+        });
+        li.addEventListener('dragend', function(){ li.classList.remove('dragging'); ul.querySelectorAll('.drag-over').forEach(function(x){ x.classList.remove('drag-over'); }); });
+        li.addEventListener('dragover', function(ev){ ev.preventDefault(); li.classList.add('drag-over'); ev.dataTransfer.dropEffect='move'; });
+        li.addEventListener('dragleave', function(){ li.classList.remove('drag-over'); });
+        li.addEventListener('drop', function(ev){
+          ev.preventDefault(); li.classList.remove('drag-over');
+          var targetIdx = parseInt(li.dataset.idx,10);
+          if(isNaN(draggedIdx) || isNaN(targetIdx) || draggedIdx===targetIdx) return;
+          var list = dayLoad();
+          if(draggedIdx<0 || draggedIdx>=list.length || targetIdx<0 || targetIdx>=list.length) return;
+          var item = list.splice(draggedIdx,1)[0];
+          list.splice(targetIdx,0,item);
+          daySave(list);
+          dayRender();
+        });
+      });
+    }
+    document.addEventListener('click', function(ev){
+      var add=ev.target.closest('a[data-action="add-day"]');
+      if(add){
+        var kind=add.getAttribute('data-kind')||'misc';
+        var title=add.getAttribute('data-title')||''; var meta=add.getAttribute('data-meta')||'';
+        if(!title && kind==='workout'){
+          var h=document.getElementById('h-wo'); title=h?h.textContent.trim():'Rutina';
+          var tm=(document.querySelector('#workout .badge')||{}).textContent||''; meta=tm.replace(/.*(\d+\s?min).*/,'$1');
+        }
+        if(!title && kind==='recipe'){
+          var hr=document.getElementById('h-rd'); title=hr?hr.textContent.trim():'Receta';
+          var tmr=(document.querySelector('#recipe .badge:last-child')||{}).textContent||''; meta=tmr.replace(/.*(\d+m).*/,'$1');
+        }
+        var items=dayLoad();
+        items.push({ kind:kind, title:title, meta:meta });
+        daySave(items);
+        dayRender();
+        var o=document.getElementById('search'); if(o) o.classList.remove('show');
+        if(typeof showToast==='function'){ showToast('Añadido a Mi día'); }
+        location.hash = '#myday';
+        ev.preventDefault();
+        return;
+      }
+      var act=ev.target.closest('#day-list a[data-action]');
+      if(act){ ev.preventDefault(); var li=act.closest('li.list-item'); if(!li) return; var idx=parseInt(li.getAttribute('data-idx'),10);
+        var list=dayLoad();
+        if(act.dataset.action==='remove'){ list.splice(idx,1); daySave(list); dayRender(); if(typeof showToast==='function'){ showToast('Eliminado'); } }
+        if(act.dataset.action==='done'){ list.splice(idx,1); daySave(list); dayRender(); if(typeof showToast==='function'){ showToast('Completado'); } }
+      }
+    });
+    dayRender();
+    window.addEventListener('hashchange', function(){ if(location.hash==='#myday') dayRender(); });
+  })();
+  </script>
+</body>
+</html>
